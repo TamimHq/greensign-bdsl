@@ -1,0 +1,13 @@
+# Runs anywhere in under a minute. Checks the whole pipeline, not real accuracy.
+name: smoke
+model: svm
+seeds: [0, 1, 2]
+n_frames: 32
+data:
+  source: synthetic
+  synthetic: {n_classes: 20, n_signers: 6, reps: 5, style: 0.08, noise: 0.04}
+split:
+  protocol: signers
+  n_test_signers: 2
+inference_min_seconds: 1.0
+output_dir: results

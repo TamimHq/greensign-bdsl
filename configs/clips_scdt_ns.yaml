@@ -1,0 +1,16 @@
+# Final run: scdt_ns. Hyperparameters chosen on validation signers by scripts/tune.py
+# (results/tuning_scdt_ns.json); the fixed test signers below were never used for tuning.
+name: final
+model: scdt_ns
+model_params: {energy: 0.9, include_mass: true}
+seeds: [0, 1, 2]
+n_frames: 32
+mirror_left: true
+data:
+  source: extracted
+  path: data/bdslw60_clips_pose_hands.npz
+split:
+  protocol: signers
+  test_signers: [U13, U17, U2, U4]
+  test_size: 0.2            # used by the 'recordings' protocol
+output_dir: results
