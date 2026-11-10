@@ -1,0 +1,115 @@
+{
+  "run_id": "fold0-svm-e36c06b04c37",
+  "created_unix": 1793820854,
+  "config": {
+    "name": "fold0",
+    "model": "svm",
+    "model_params": {
+      "C": 10.0
+    },
+    "seeds": [
+      0
+    ],
+    "n_frames": 32,
+    "mirror_left": true,
+    "data": {
+      "source": "extracted",
+      "path": "data/bdslw60_clips_pose_hands.npz",
+      "name_pattern": null,
+      "synthetic": {
+        "n_classes": 8,
+        "n_signers": 6,
+        "reps": 5
+      }
+    },
+    "split": {
+      "protocol": "signers",
+      "test_size": 0.2,
+      "test_signers": [
+        "U4",
+        "U6",
+        "U11",
+        "U16"
+      ],
+      "n_test_signers": 2,
+      "train_fraction": 1.0
+    },
+    "country_iso": "BGD",
+    "use_codecarbon": true,
+    "inference_min_seconds": 3.0,
+    "output_dir": "results"
+  },
+  "config_hash": "e36c06b04c37",
+  "data": {
+    "fingerprint": "18045e4db6d4",
+    "n_samples": 9307,
+    "n_classes": 60,
+    "n_signers": 18,
+    "mean_right_hand_missing_frac": 0.3041349069414055,
+    "synthetic": false
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v233-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "codecarbon": "3.3.2",
+      "pytranskit": "0.3.1",
+      "torch": "2.15.0"
+    }
+  },
+  "skipped": {
+    "count": 0,
+    "examples": []
+  },
+  "summary": {
+    "accuracy_mean": 0.7762931034482758,
+    "accuracy_std": 0.0,
+    "train_kwh_mean": 2.2642279251440742e-05,
+    "energy_method": "codecarbon"
+  },
+  "seeds": [
+    {
+      "seed": 0,
+      "accuracy_by_test_signer": {
+        "U4": 0.6373626373626373,
+        "U6": 0.8576687116564418,
+        "U11": 0.8054474708171206,
+        "U16": 0.7731958762886598
+      },
+      "split": {
+        "protocol": "signers",
+        "n_train": 6987,
+        "n_test": 2320,
+        "test_signers": [
+          "U4",
+          "U6",
+          "U11",
+          "U16"
+        ]
+      },
+      "accuracy": 0.7762931034482758,
+      "macro_f1": 0.7722893397689468,
+      "train_energy": {
+        "seconds": 5.8353061050002,
+        "kwh": 2.2642279251440742e-05,
+        "kg_co2e": 1.5655120939517896e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 1.9946232874049154e-05,
+        "kg_co2e_per_1k": 1.37910448176792e-05,
+        "ms_per_item": 5.152728726293704,
+        "items_measured": 2320,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 4701018,
+      "model_bytes": 37687622
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "run_id": "final-scdt_ns-438043937536",
+  "created_unix": 1793818305,
+  "config": {
+    "name": "final",
+    "model": "scdt_ns",
+    "model_params": {
+      "energy": 0.99,
+      "include_mass": true
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_frames": 32,
+    "mirror_left": true,
+    "data": {
+      "source": "extracted",
+      "path": "data/bdslw60_clips_pose_hands.npz",
+      "name_pattern": null,
+      "synthetic": {
+        "n_classes": 8,
+        "n_signers": 6,
+        "reps": 5
+      }
+    },
+    "split": {
+      "protocol": "recordings",
+      "test_size": 0.2,
+      "test_signers": [
+        "U13",
+        "U17",
+        "U2",
+        "U4"
+      ],
+      "n_test_signers": 2,
+      "train_fraction": 1.0
+    },
+    "country_iso": "BGD",
+    "use_codecarbon": true,
+    "inference_min_seconds": 3.0,
+    "output_dir": "results"
+  },
+  "config_hash": "438043937536",
+  "data": {
+    "fingerprint": "18045e4db6d4",
+    "n_samples": 9307,
+    "n_classes": 60,
+    "n_signers": 18,
+    "mean_right_hand_missing_frac": 0.3041349069414055,
+    "synthetic": false
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v233-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "codecarbon": "3.3.2",
+      "pytranskit": "0.3.1",
+      "torch": "2.15.0"
+    }
+  },
+  "skipped": {
+    "count": 0,
+    "examples": []
+  },
+  "summary": {
+    "accuracy_mean": 0.4662878373982758,
+    "accuracy_std": 0.03687732842543697,
+    "train_kwh_mean": 9.401451511921085e-05,
+    "energy_method": "codecarbon"
+  },
+  "seeds": [
+    {
+      "seed": 0,
+      "accuracy_by_test_signer": {
+        "U1": 0.10106382978723404,
+        "U2": 0.7058823529411765,
+        "U3": 0.6557377049180327,
+        "U4": 0.2905027932960894,
+        "U5": 0.5217391304347826,
+        "U6": 0.6060606060606061,
+        "U7": 0.1111111111111111,
+        "U8": 0.4298245614035088,
+        "U9": 0.543859649122807,
+        "U10": 0.28888888888888886,
+        "U11": 0.47596153846153844,
+        "U12": 0.19230769230769232,
+        "U13": 0.34375,
+        "U14": 0.7,
+        "U15": 0.3402777777777778,
+        "U16": 0.6190476190476191,
+        "U18": 0.5151515151515151
+      },
+      "split": {
+        "protocol": "recordings",
+        "n_train": 7430,
+        "n_test": 1877,
+        "test_signers": []
+      },
+      "accuracy": 0.43367075119872134,
+      "macro_f1": 0.41444129908909527,
+      "train_energy": {
+        "seconds": 23.664525726999273,
+        "kwh": 9.144142012039787e-05,
+        "kg_co2e": 6.322360372686441e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 3.3413772991440286e-05,
+        "kg_co2e_per_1k": 2.310265019778472e-05,
+        "ms_per_item": 8.647814615343986,
+        "items_measured": 1877,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 105105600,
+      "model_bytes": 420422400
+    },
+    {
+      "seed": 1,
+      "accuracy_by_test_signer": {
+        "U1": 0.2606060606060606,
+        "U2": 0.6089743589743589,
+        "U3": 0.567741935483871,
+        "U4": 0.3488372093023256,
+        "U5": 0.5661375661375662,
+        "U6": 0.4601226993865031,
+        "U7": 0.6956521739130435,
+        "U8": 0.5194805194805194,
+        "U9": 0.25517241379310346,
+        "U10": 0.42105263157894735,
+        "U11": 0.45454545454545453,
+        "U12": 0.2621359223300971,
+        "U13": 0.48514851485148514,
+        "U14": 0.5384615384615384,
+        "U15": 0.29069767441860467,
+        "U16": 1.0,
+        "U17": 0.48,
+        "U18": 0.6
+      },
+      "split": {
+        "protocol": "recordings",
+        "n_train": 7436,
+        "n_test": 1871,
+        "test_signers": []
+      },
+      "accuracy": 0.44735435595938,
+      "macro_f1": 0.4300575032382937,
+      "train_energy": {
+        "seconds": 24.685945761999392,
+        "kwh": 9.560073340597842e-05,
+        "kg_co2e": 6.609939868496095e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 3.177869081621961e-05,
+        "kg_co2e_per_1k": 2.197213639593322e-05,
+        "ms_per_item": 8.21477353661137,
+        "items_measured": 1871,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 104385600,
+      "model_bytes": 417542400
+    },
+    {
+      "seed": 2,
+      "accuracy_by_test_signer": {
+        "U1": 0.354978354978355,
+        "U2": 0.24166666666666667,
+        "U3": 0.7389558232931727,
+        "U4": 0.453125,
+        "U5": 0.6940298507462687,
+        "U6": 0.6585365853658537,
+        "U7": 1.0,
+        "U8": 0.5576923076923077,
+        "U9": 0.6210526315789474,
+        "U10": 0.34375,
+        "U11": 0.7127659574468085,
+        "U12": 0.2112676056338028,
+        "U13": 0.4855072463768116,
+        "U14": 0.75,
+        "U15": 0.20481927710843373,
+        "U16": 0.1,
+        "U17": 0.5909090909090909,
+        "U18": 1.0
+      },
+      "split": {
+        "protocol": "recordings",
+        "n_train": 7401,
+        "n_test": 1906,
+        "test_signers": []
+      },
+      "accuracy": 0.5178384050367262,
+      "macro_f1": 0.45098931078495136,
+      "train_energy": {
+        "seconds": 24.51283838800009,
+        "kwh": 9.500139183125625e-05,
+        "kg_co2e": 6.568500732744072e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 3.3873155321021736e-05,
+        "kg_co2e_per_1k": 2.342027219366296e-05,
+        "ms_per_item": 8.742264931794585,
+        "items_measured": 1906,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 100324800,
+      "model_bytes": 401299200
+    }
+  ]
+}

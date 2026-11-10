@@ -1,0 +1,99 @@
+{
+  "model": "bilstm",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "max_epochs": [
+      30,
+      60,
+      100
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "max_epochs": 30
+      },
+      "val_acc": 0.5148148148148148,
+      "train_seconds": 126.22813830012456,
+      "train_kwh": 0.0009552924508335051,
+      "train_kg_co2e": 0.0006604997087232446,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 248.703125,
+      "train_kwh_cpu_time": 0.0002590657552083333,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "max_epochs": 60
+      },
+      "val_acc": 0.5088888888888888,
+      "train_seconds": 247.9884921000339,
+      "train_kwh": 0.0018404122530583818,
+      "train_kg_co2e": 0.0012724812762993489,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 493.890625,
+      "train_kwh_cpu_time": 0.0005144694010416667,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "max_epochs": 100
+      },
+      "val_acc": 0.5237037037037037,
+      "train_seconds": 413.84755890001543,
+      "train_kwh": 0.0030674196427775903,
+      "train_kg_co2e": 0.0021208476826324965,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 825.046875,
+      "train_kwh_cpu_time": 0.000859423828125,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    }
+  ],
+  "chosen": {
+    "max_epochs": 100
+  },
+  "chosen_val_acc": 0.5237037037037037,
+  "tuning_kwh_total": 0.005863124346669477,
+  "tuning_cpu_seconds_total": 1567.640625,
+  "threads": 2,
+  "machine": {
+    "label": "i3-1115g4-4t",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+    "physical_cores": 2,
+    "logical_cpus": 4,
+    "usable_cpus": 4,
+    "threads_limit": 2,
+    "ram_gb": 12.6,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.0",
+    "virtualised": null,
+    "rapl": "absent",
+    "codecarbon_assumed_tdp_w": 28.0,
+    "known_chip": "i3-1115G4",
+    "watts_per_thread": 3.75,
+    "watts_per_thread_source": "Intel ARK (base TDP 15 W, 2C/4T)",
+    "idle_watts": null
+  },
+  "created_unix": 1793889882
+}

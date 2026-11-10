@@ -1,0 +1,64 @@
+{
+  "model": "transformer",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "max_epochs": [
+      30,
+      60,
+      100
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "max_epochs": 30
+      },
+      "val_acc": 0.6659259259259259,
+      "train_seconds": 143.30855438100025,
+      "train_kwh": 0.000709286039858617,
+      "train_kg_co2e": 0.0004904081701046862,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "max_epochs": 60
+      },
+      "val_acc": 0.682962962962963,
+      "train_seconds": 295.4699974060004,
+      "train_kwh": 0.001462869327535192,
+      "train_kg_co2e": 0.0010114439446204347,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "max_epochs": 100
+      },
+      "val_acc": 0.6866666666666666,
+      "train_seconds": 498.68185200399967,
+      "train_kwh": 0.0024693899802168506,
+      "train_kg_co2e": 0.0017073633956117128,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    }
+  ],
+  "chosen": {
+    "max_epochs": 60
+  },
+  "chosen_val_acc": 0.682962962962963,
+  "tuning_kwh_total": 0.004641545347610659,
+  "created_unix": 1793815449
+}

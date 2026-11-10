@@ -1,0 +1,172 @@
+{
+  "run_id": "clips-svm-fb995d144210",
+  "created_unix": 1793809095,
+  "config": {
+    "name": "clips",
+    "model": "svm",
+    "model_params": {},
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_frames": 32,
+    "mirror_left": true,
+    "data": {
+      "source": "extracted",
+      "path": "data/bdslw60_clips_pose_hands.npz",
+      "name_pattern": null,
+      "synthetic": {
+        "n_classes": 8,
+        "n_signers": 6,
+        "reps": 5
+      }
+    },
+    "split": {
+      "protocol": "signers",
+      "test_size": 0.2,
+      "test_signers": null,
+      "n_test_signers": 4,
+      "train_fraction": 1.0
+    },
+    "country_iso": "BGD",
+    "use_codecarbon": true,
+    "inference_min_seconds": 3.0,
+    "output_dir": "results"
+  },
+  "config_hash": "fb995d144210",
+  "data": {
+    "fingerprint": "18045e4db6d4",
+    "n_samples": 9307,
+    "n_classes": 60,
+    "n_signers": 18,
+    "mean_right_hand_missing_frac": 0.3041349069414055,
+    "synthetic": false
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v233-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "codecarbon": "3.3.2",
+      "pytranskit": "0.3.1",
+      "torch": "2.15.0"
+    }
+  },
+  "skipped": {
+    "count": 0,
+    "examples": []
+  },
+  "summary": {
+    "accuracy_mean": 0.6979224390514447,
+    "accuracy_std": 0.009837033482246791,
+    "train_kwh_mean": 2.914342470399722e-05,
+    "energy_method": "codecarbon"
+  },
+  "seeds": [
+    {
+      "seed": 0,
+      "split": {
+        "protocol": "signers",
+        "n_train": 7189,
+        "n_test": 2118,
+        "test_signers": [
+          "U13",
+          "U17",
+          "U2",
+          "U4"
+        ]
+      },
+      "accuracy": 0.7115203021718602,
+      "macro_f1": 0.7026244468084368,
+      "train_energy": {
+        "seconds": 6.910179916000004,
+        "kwh": 2.674590692281206e-05,
+        "kg_co2e": 1.849241425140841e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 2.516019639273702e-05,
+        "kg_co2e_per_1k": 1.7396036548098695e-05,
+        "ms_per_item": 6.519199742681789,
+        "items_measured": 2118,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 4633888,
+      "model_bytes": 37150302
+    },
+    {
+      "seed": 1,
+      "split": {
+        "protocol": "signers",
+        "n_train": 7801,
+        "n_test": 1506,
+        "test_signers": [
+          "U16",
+          "U17",
+          "U4",
+          "U9"
+        ]
+      },
+      "accuracy": 0.6885790172642763,
+      "macro_f1": 0.6812607370037562,
+      "train_energy": {
+        "seconds": 8.094083209000019,
+        "kwh": 3.126375208040105e-05,
+        "kg_co2e": 2.161610208966217e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 2.8996857044694164e-05,
+        "kg_co2e_per_1k": 2.0048745926129033e-05,
+        "ms_per_item": 7.4790462191235125,
+        "items_measured": 1506,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 5010775,
+      "model_bytes": 40166970
+    },
+    {
+      "seed": 2,
+      "split": {
+        "protocol": "signers",
+        "n_train": 7554,
+        "n_test": 1753,
+        "test_signers": [
+          "U10",
+          "U13",
+          "U14",
+          "U4"
+        ]
+      },
+      "accuracy": 0.6936679977181974,
+      "macro_f1": 0.6893049547583374,
+      "train_energy": {
+        "seconds": 7.618242857000041,
+        "kwh": 2.9420615108778548e-05,
+        "kg_co2e": 2.0341736912975686e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 2.9704476636179797e-05,
+        "kg_co2e_per_1k": 2.053800189549771e-05,
+        "ms_per_item": 7.6969423051911114,
+        "items_measured": 1753,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 4865007,
+      "model_bytes": 39000218
+    }
+  ]
+}

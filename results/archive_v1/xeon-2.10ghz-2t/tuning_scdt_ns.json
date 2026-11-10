@@ -1,0 +1,108 @@
+{
+  "model": "scdt_ns",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "energy": [
+      0.9,
+      0.95,
+      0.99
+    ],
+    "include_mass": [
+      false,
+      true
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "energy": 0.9,
+        "include_mass": false
+      },
+      "val_acc": 0.4822222222222222,
+      "train_seconds": 33.468721621999975,
+      "train_kwh": 0.00013000744289243347,
+      "train_kg_co2e": 8.988857609770031e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "energy": 0.9,
+        "include_mass": true
+      },
+      "val_acc": 0.5407407407407407,
+      "train_seconds": 30.014574044000256,
+      "train_kwh": 0.00011606871410994845,
+      "train_kg_co2e": 8.025118569147356e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "energy": 0.95,
+        "include_mass": false
+      },
+      "val_acc": 0.482962962962963,
+      "train_seconds": 20.473438925000664,
+      "train_kwh": 7.917568879835472e-05,
+      "train_kg_co2e": 5.474294216775924e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "energy": 0.95,
+        "include_mass": true
+      },
+      "val_acc": 0.5451851851851852,
+      "train_seconds": 20.91285185900051,
+      "train_kwh": 8.09971861319397e-05,
+      "train_kg_co2e": 5.6002345460670565e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "energy": 0.99,
+        "include_mass": false
+      },
+      "val_acc": 0.48444444444444446,
+      "train_seconds": 20.626351165000415,
+      "train_kwh": 7.979329598520595e-05,
+      "train_kg_co2e": 5.516996257042723e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "energy": 0.99,
+        "include_mass": true
+      },
+      "val_acc": 0.5444444444444444,
+      "train_seconds": 19.921271036999315,
+      "train_kwh": 7.709333311960407e-05,
+      "train_kg_co2e": 5.3303178545558574e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    }
+  ],
+  "chosen": {
+    "energy": 0.99,
+    "include_mass": true
+  },
+  "chosen_val_acc": 0.5444444444444444,
+  "tuning_kwh_total": 0.0005631356610374863,
+  "created_unix": 1793813467
+}

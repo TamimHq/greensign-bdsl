@@ -1,0 +1,99 @@
+{
+  "model": "svm",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "C": [
+      1.0,
+      10.0,
+      100.0
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "C": 1.0
+      },
+      "val_acc": 0.5311111111111111,
+      "train_seconds": 3.049547408999956,
+      "train_kwh": 1.1625278020507962e-05,
+      "train_kg_co2e": 8.037845101437431e-06,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 3.030000000000001,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "C": 10.0
+      },
+      "val_acc": 0.54,
+      "train_seconds": 3.053695626000035,
+      "train_kwh": 1.1673248861905538e-05,
+      "train_kg_co2e": 8.07101266885897e-06,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 3.0500000000000007,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "C": 100.0
+      },
+      "val_acc": 0.5385185185185185,
+      "train_seconds": 3.547122490999982,
+      "train_kwh": 1.3736725414938703e-05,
+      "train_kg_co2e": 9.497723055868184e-06,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 3.530000000000001,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    }
+  ],
+  "chosen": {
+    "C": 10.0
+  },
+  "chosen_val_acc": 0.54,
+  "tuning_kwh_total": 3.70352522973522e-05,
+  "tuning_cpu_seconds_total": 9.610000000000003,
+  "threads": 2,
+  "machine": {
+    "label": "xeon-2.10ghz-2t",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "physical_cores": 2,
+    "logical_cpus": 2,
+    "usable_cpus": 2,
+    "threads_limit": 2,
+    "ram_gb": 8.4,
+    "os": "Linux-6.18.44-fc-v236-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "virtualised": true,
+    "rapl": "absent",
+    "codecarbon_assumed_tdp_w": 8,
+    "known_chip": null,
+    "watts_per_thread": null,
+    "watts_per_thread_source": null,
+    "idle_watts": null
+  },
+  "created_unix": 1793862209
+}

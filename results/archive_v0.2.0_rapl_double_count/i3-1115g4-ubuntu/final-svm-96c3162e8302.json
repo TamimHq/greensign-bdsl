@@ -1,0 +1,240 @@
+{
+  "run_id": "final-svm-96c3162e8302",
+  "created_unix": 1794251917,
+  "config": {
+    "name": "final",
+    "model": "svm",
+    "model_params": {
+      "C": 10.0
+    },
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_frames": 32,
+    "mirror_left": true,
+    "data": {
+      "source": "extracted",
+      "path": "data/bdslw60_clips_pose_hands.npz",
+      "name_pattern": null,
+      "synthetic": {
+        "n_classes": 8,
+        "n_signers": 6,
+        "reps": 5
+      }
+    },
+    "split": {
+      "protocol": "signers",
+      "test_size": 0.2,
+      "test_signers": [
+        "U13",
+        "U17",
+        "U2",
+        "U4"
+      ],
+      "n_test_signers": 2,
+      "train_fraction": 1.0
+    },
+    "country_iso": "BGD",
+    "use_codecarbon": true,
+    "inference_min_seconds": 3.0,
+    "threads": 2,
+    "output_dir": "results"
+  },
+  "config_hash": "96c3162e8302",
+  "data": {
+    "fingerprint": "18045e4db6d4",
+    "n_samples": 9307,
+    "n_classes": 60,
+    "n_signers": 18,
+    "mean_right_hand_missing_frac": 0.3041349069414055,
+    "synthetic": false
+  },
+  "environment": {
+    "python": "3.12.3",
+    "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "numpy": "2.5.4",
+      "scikit-learn": "1.9.1",
+      "codecarbon": "3.3.2",
+      "torch": "2.15.0+cpu"
+    }
+  },
+  "machine": {
+    "label": "i3-1115g4-ubuntu",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+    "physical_cores": 2,
+    "logical_cpus": 4,
+    "usable_cpus": 4,
+    "threads_limit": 2,
+    "ram_gb": 12.2,
+    "os": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "virtualised": false,
+    "rapl": "readable",
+    "codecarbon_assumed_tdp_w": 28.0,
+    "known_chip": "i3-1115G4",
+    "watts_per_thread": 3.75,
+    "watts_per_thread_source": "Intel ARK (base TDP 15 W, 2C/4T)",
+    "idle_watts": 10.708721635825045
+  },
+  "skipped": {
+    "count": 0,
+    "examples": []
+  },
+  "summary": {
+    "accuracy_mean": 0.7115203021718602,
+    "accuracy_std": 0.0,
+    "train_kwh_mean": 2.3632602011025672e-05,
+    "energy_method": "codecarbon",
+    "train_cpu_seconds_mean": 3.503333333333334
+  },
+  "seeds": [
+    {
+      "seed": 0,
+      "accuracy_by_test_signer": {
+        "U2": 0.7741935483870968,
+        "U4": 0.6577708006279435,
+        "U13": 0.6859903381642513,
+        "U17": 0.7413793103448276
+      },
+      "split": {
+        "protocol": "signers",
+        "n_train": 7189,
+        "n_test": 2118,
+        "test_signers": [
+          "U13",
+          "U17",
+          "U2",
+          "U4"
+        ]
+      },
+      "accuracy": 0.7115203021718602,
+      "macro_f1": 0.7026244468084368,
+      "train_energy": {
+        "seconds": 3.446384283000043,
+        "kwh": 2.3311754640568985e-05,
+        "kg_co2e": 1.6118003587790442e-05,
+        "method": "codecarbon",
+        "country": "BGD",
+        "cpu_seconds": 3.4699999999999998,
+        "kwh_cpu_time": 3.614583333333333e-06,
+        "rapl_kwh_gross": 3.932478277777778e-05,
+        "rapl_kwh_net": 2.9073013350908355e-05,
+        "idle_watts": 10.708721635825045
+      },
+      "inference": {
+        "kwh_per_1k": 1.6706830618075465e-05,
+        "kg_co2e_per_1k": 1.1551286464474177e-05,
+        "ms_per_item": 2.690688610953561,
+        "items_measured": 2118,
+        "method": "codecarbon",
+        "cpu_seconds_per_1k": 2.7101038715769605,
+        "kwh_cpu_time_per_1k": 2.8230248662260004e-06,
+        "rapl_kwh_net_per_1k": 1.9873337496420565e-05
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 4633888,
+      "model_bytes": 37150302
+    },
+    {
+      "seed": 1,
+      "accuracy_by_test_signer": {
+        "U2": 0.7741935483870968,
+        "U4": 0.6577708006279435,
+        "U13": 0.6859903381642513,
+        "U17": 0.7413793103448276
+      },
+      "split": {
+        "protocol": "signers",
+        "n_train": 7189,
+        "n_test": 2118,
+        "test_signers": [
+          "U13",
+          "U17",
+          "U2",
+          "U4"
+        ]
+      },
+      "accuracy": 0.7115203021718602,
+      "macro_f1": 0.7026244468084368,
+      "train_energy": {
+        "seconds": 3.5468294540000898,
+        "kwh": 2.4164493207776887e-05,
+        "kg_co2e": 1.6707596413282227e-05,
+        "method": "codecarbon",
+        "country": "BGD",
+        "cpu_seconds": 3.5599999999999987,
+        "kwh_cpu_time": 3.708333333333332e-06,
+        "rapl_kwh_gross": 4.033252111111112e-05,
+        "rapl_kwh_net": 2.978196296871326e-05,
+        "idle_watts": 10.708721635825045
+      },
+      "inference": {
+        "kwh_per_1k": 1.6760767560749503e-05,
+        "kg_co2e_per_1k": 1.1588579059945374e-05,
+        "ms_per_item": 2.6918121789423086,
+        "items_measured": 2118,
+        "method": "codecarbon",
+        "cpu_seconds_per_1k": 2.705382436260625,
+        "kwh_cpu_time_per_1k": 2.818106704438151e-06,
+        "rapl_kwh_net_per_1k": 1.9977203600852576e-05
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 4633888,
+      "model_bytes": 37150302
+    },
+    {
+      "seed": 2,
+      "accuracy_by_test_signer": {
+        "U2": 0.7741935483870968,
+        "U4": 0.6577708006279435,
+        "U13": 0.6859903381642513,
+        "U17": 0.7413793103448276
+      },
+      "split": {
+        "protocol": "signers",
+        "n_train": 7189,
+        "n_test": 2118,
+        "test_signers": [
+          "U13",
+          "U17",
+          "U2",
+          "U4"
+        ]
+      },
+      "accuracy": 0.7115203021718602,
+      "macro_f1": 0.7026244468084368,
+      "train_energy": {
+        "seconds": 3.4595022379999136,
+        "kwh": 2.3421558184731145e-05,
+        "kg_co2e": 1.6193922966063144e-05,
+        "method": "codecarbon",
+        "country": "BGD",
+        "cpu_seconds": 3.480000000000004,
+        "kwh_cpu_time": 3.6250000000000043e-06,
+        "rapl_kwh_gross": 3.9466078611111115e-05,
+        "rapl_kwh_net": 2.9175287926318104e-05,
+        "idle_watts": 10.708721635825045
+      },
+      "inference": {
+        "kwh_per_1k": 1.6800409435491663e-05,
+        "kg_co2e_per_1k": 1.1615987888202726e-05,
+        "ms_per_item": 2.6938987190744927,
+        "items_measured": 2118,
+        "method": "codecarbon",
+        "cpu_seconds_per_1k": 2.7053824362606185,
+        "kwh_cpu_time_per_1k": 2.8181067044381442e-06,
+        "rapl_kwh_net_per_1k": 2.0064076703379186e-05
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 4633888,
+      "model_bytes": 37150302
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "model": "svm",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "C": [
+      1.0,
+      10.0,
+      100.0
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "C": 1.0
+      },
+      "val_acc": 0.5311111111111111,
+      "train_seconds": 5.380221205999987,
+      "train_kwh": 2.0892930777759493e-05,
+      "train_kg_co2e": 1.4445602161981468e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "C": 10.0
+      },
+      "val_acc": 0.54,
+      "train_seconds": 5.052805913999691,
+      "train_kwh": 1.9443585113703884e-05,
+      "train_kg_co2e": 1.3443508627051116e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    },
+    {
+      "params": {
+        "C": 100.0
+      },
+      "val_acc": 0.5385185185185185,
+      "train_seconds": 5.33628038400002,
+      "train_kwh": 2.0618962306206317e-05,
+      "train_kg_co2e": 1.4256177347096415e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD"
+    }
+  ],
+  "chosen": {
+    "C": 10.0
+  },
+  "chosen_val_acc": 0.54,
+  "tuning_kwh_total": 6.0955478197669696e-05,
+  "created_unix": 1793813262
+}

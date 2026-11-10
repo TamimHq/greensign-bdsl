@@ -1,0 +1,99 @@
+{
+  "model": "bilstm",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "max_epochs": [
+      30,
+      60,
+      100
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "max_epochs": 30
+      },
+      "val_acc": 0.4962962962962963,
+      "train_seconds": 131.50011701199992,
+      "train_kwh": 0.0006481993187887543,
+      "train_kg_co2e": 0.0004481721392030514,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 256.1600000000001,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "max_epochs": 60
+      },
+      "val_acc": 0.5281481481481481,
+      "train_seconds": 253.02516342700005,
+      "train_kwh": 0.0012542080844907392,
+      "train_kg_co2e": 0.0008671732659058265,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 498.5999999999998,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "max_epochs": 100
+      },
+      "val_acc": 0.4948148148148148,
+      "train_seconds": 426.11017951300005,
+      "train_kwh": 0.0021126794353147627,
+      "train_kg_co2e": 0.0014607298010504153,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 840.0299999999997,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    }
+  ],
+  "chosen": {
+    "max_epochs": 60
+  },
+  "chosen_val_acc": 0.5281481481481481,
+  "tuning_kwh_total": 0.004015086838594256,
+  "tuning_cpu_seconds_total": 1594.7899999999995,
+  "threads": 2,
+  "machine": {
+    "label": "xeon-2.10ghz-2t",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "physical_cores": 2,
+    "logical_cpus": 2,
+    "usable_cpus": 2,
+    "threads_limit": 2,
+    "ram_gb": 8.4,
+    "os": "Linux-6.18.44-fc-v236-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "virtualised": true,
+    "rapl": "absent",
+    "codecarbon_assumed_tdp_w": 8,
+    "known_chip": null,
+    "watts_per_thread": null,
+    "watts_per_thread_source": null,
+    "idle_watts": null
+  },
+  "created_unix": 1793863322
+}

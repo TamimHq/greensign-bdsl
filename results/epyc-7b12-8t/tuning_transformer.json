@@ -1,0 +1,99 @@
+{
+  "model": "transformer",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "max_epochs": [
+      30,
+      60,
+      100
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "max_epochs": 30
+      },
+      "val_acc": 0.6651851851851852,
+      "train_seconds": 99.576806755,
+      "train_kwh": 0.0019352788052247325,
+      "train_kg_co2e": 0.0013380730539992375,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 199.33999999999992,
+      "train_kwh_cpu_time": 0.00010382291666666661,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "max_epochs": 60
+      },
+      "val_acc": 0.6837037037037037,
+      "train_seconds": 199.5792965769997,
+      "train_kwh": 0.00388162948833585,
+      "train_kg_co2e": 0.0026838013261597784,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 399.72000000000025,
+      "train_kwh_cpu_time": 0.00020818750000000012,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "max_epochs": 100
+      },
+      "val_acc": 0.6896296296296296,
+      "train_seconds": 329.488871689,
+      "train_kwh": 0.0064093900097544464,
+      "train_kg_co2e": 0.004431522756034332,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 660.1300000000001,
+      "train_kwh_cpu_time": 0.00034381770833333334,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    }
+  ],
+  "chosen": {
+    "max_epochs": 100
+  },
+  "chosen_val_acc": 0.6896296296296296,
+  "tuning_kwh_total": 0.01222629830331503,
+  "tuning_cpu_seconds_total": 1259.1900000000003,
+  "threads": 2,
+  "machine": {
+    "label": "epyc-7b12-8t",
+    "cpu_model": "AMD EPYC 7B12",
+    "physical_cores": 4,
+    "logical_cpus": 8,
+    "usable_cpus": 8,
+    "threads_limit": 2,
+    "ram_gb": 54.8,
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "virtualised": true,
+    "rapl": "absent",
+    "codecarbon_assumed_tdp_w": 240.0,
+    "known_chip": "EPYC 7B12",
+    "watts_per_thread": 1.875,
+    "watts_per_thread_source": "AMD (64C/128T, default TDP 240 W)",
+    "idle_watts": null
+  },
+  "created_unix": 1793899920
+}

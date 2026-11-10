@@ -1,0 +1,99 @@
+{
+  "model": "svm",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "C": [
+      1.0,
+      10.0,
+      100.0
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "C": 1.0
+      },
+      "val_acc": 0.5311111111111111,
+      "train_seconds": 2.406282899901271,
+      "train_kwh": 1.5969382221194144e-05,
+      "train_kg_co2e": 1.1041406530938065e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 2.390625,
+      "train_kwh_cpu_time": 2.490234375e-06,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "C": 10.0
+      },
+      "val_acc": 0.54,
+      "train_seconds": 2.0752309998497367,
+      "train_kwh": 1.3132937501032608e-05,
+      "train_kg_co2e": 9.080257450526456e-06,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 2.09375,
+      "train_kwh_cpu_time": 2.1809895833333333e-06,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "C": 100.0
+      },
+      "val_acc": 0.5385185185185185,
+      "train_seconds": 2.063263999996707,
+      "train_kwh": 1.3319522222255666e-05,
+      "train_kg_co2e": 9.209264179212012e-06,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 2.078125,
+      "train_kwh_cpu_time": 2.1647135416666667e-06,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    }
+  ],
+  "chosen": {
+    "C": 10.0
+  },
+  "chosen_val_acc": 0.54,
+  "tuning_kwh_total": 4.2421841944482414e-05,
+  "tuning_cpu_seconds_total": 6.5625,
+  "threads": 2,
+  "machine": {
+    "label": "i3-1115g4-4t",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+    "physical_cores": 2,
+    "logical_cpus": 4,
+    "usable_cpus": 4,
+    "threads_limit": 2,
+    "ram_gb": 12.6,
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.0",
+    "virtualised": null,
+    "rapl": "absent",
+    "codecarbon_assumed_tdp_w": 28.0,
+    "known_chip": "i3-1115G4",
+    "watts_per_thread": 3.75,
+    "watts_per_thread_source": "Intel ARK (base TDP 15 W, 2C/4T)",
+    "idle_watts": null
+  },
+  "created_unix": 1793888838
+}

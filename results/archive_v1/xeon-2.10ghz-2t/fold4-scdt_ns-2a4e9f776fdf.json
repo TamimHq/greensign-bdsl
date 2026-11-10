@@ -1,0 +1,113 @@
+{
+  "run_id": "fold4-scdt_ns-2a4e9f776fdf",
+  "created_unix": 1793821440,
+  "config": {
+    "name": "fold4",
+    "model": "scdt_ns",
+    "model_params": {
+      "energy": 0.99,
+      "include_mass": true
+    },
+    "seeds": [
+      0
+    ],
+    "n_frames": 32,
+    "mirror_left": true,
+    "data": {
+      "source": "extracted",
+      "path": "data/bdslw60_clips_pose_hands.npz",
+      "name_pattern": null,
+      "synthetic": {
+        "n_classes": 8,
+        "n_signers": 6,
+        "reps": 5
+      }
+    },
+    "split": {
+      "protocol": "signers",
+      "test_size": 0.2,
+      "test_signers": [
+        "U2",
+        "U13",
+        "U17"
+      ],
+      "n_test_signers": 2,
+      "train_fraction": 1.0
+    },
+    "country_iso": "BGD",
+    "use_codecarbon": true,
+    "inference_min_seconds": 3.0,
+    "output_dir": "results"
+  },
+  "config_hash": "2a4e9f776fdf",
+  "data": {
+    "fingerprint": "18045e4db6d4",
+    "n_samples": 9307,
+    "n_classes": 60,
+    "n_signers": 18,
+    "mean_right_hand_missing_frac": 0.3041349069414055,
+    "synthetic": false
+  },
+  "environment": {
+    "python": "3.13.18",
+    "platform": "Linux-6.18.44-fc-v233-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "packages": {
+      "numpy": "2.5.3",
+      "scikit-learn": "1.9.1",
+      "codecarbon": "3.3.2",
+      "pytranskit": "0.3.1",
+      "torch": "2.15.0"
+    }
+  },
+  "skipped": {
+    "count": 0,
+    "examples": []
+  },
+  "summary": {
+    "accuracy_mean": 0.62525320729237,
+    "accuracy_std": 0.0,
+    "train_kwh_mean": 0.00010444794814719411,
+    "energy_method": "codecarbon"
+  },
+  "seeds": [
+    {
+      "seed": 0,
+      "accuracy_by_test_signer": {
+        "U2": 0.6814516129032258,
+        "U13": 0.534621578099839,
+        "U17": 0.75
+      },
+      "split": {
+        "protocol": "signers",
+        "n_train": 7826,
+        "n_test": 1481,
+        "test_signers": [
+          "U2",
+          "U13",
+          "U17"
+        ]
+      },
+      "accuracy": 0.62525320729237,
+      "macro_f1": 0.6113920753486835,
+      "train_energy": {
+        "seconds": 27.01946440699976,
+        "kwh": 0.00010444794814719411,
+        "kg_co2e": 7.221646027639962e-05,
+        "method": "codecarbon",
+        "country": "BGD"
+      },
+      "inference": {
+        "kwh_per_1k": 3.1624977795854634e-05,
+        "kg_co2e_per_1k": 2.186585752280965e-05,
+        "ms_per_item": 8.16594313706952,
+        "items_measured": 1481,
+        "method": "codecarbon"
+      },
+      "train_log": {},
+      "train_curve": null,
+      "n_parameters": 106128000,
+      "model_bytes": 424512000
+    }
+  ]
+}

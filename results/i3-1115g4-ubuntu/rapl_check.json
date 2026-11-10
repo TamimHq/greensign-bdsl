@@ -1,0 +1,111 @@
+{
+  "machine": {
+    "label": "i3-1115g4-ubuntu",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+    "physical_cores": 2,
+    "logical_cpus": 4,
+    "usable_cpus": 4,
+    "threads_limit": 2,
+    "ram_gb": 12.2,
+    "os": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "virtualised": false,
+    "rapl": "readable",
+    "rapl_domains": [
+      "package-0 (intel-rapl:0)"
+    ],
+    "psys_domains": [
+      "psys (intel-rapl:1)"
+    ],
+    "powercap_zones": [
+      {
+        "zone": "intel-rapl-mmio:0",
+        "name": "package-0",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:0",
+        "name": "package-0",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:0:0",
+        "name": "core",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:0:1",
+        "name": "uncore",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:1",
+        "name": "psys",
+        "readable": true
+      }
+    ],
+    "codecarbon_assumed_tdp_w": 28.0,
+    "known_chip": "i3-1115G4",
+    "watts_per_thread": 3.75,
+    "watts_per_thread_source": "Intel ARK (base TDP 15 W, 2C/4T)"
+  },
+  "zones": [
+    {
+      "zone": "intel-rapl-mmio:0",
+      "name": "package-0"
+    },
+    {
+      "zone": "intel-rapl:0",
+      "name": "package-0"
+    },
+    {
+      "zone": "intel-rapl:0:0",
+      "name": "core"
+    },
+    {
+      "zone": "intel-rapl:0:1",
+      "name": "uncore"
+    },
+    {
+      "zone": "intel-rapl:1",
+      "name": "psys"
+    }
+  ],
+  "watts": {
+    "idle": [
+      1.5395998321222604,
+      1.5395998321222604,
+      0.21938538199878344,
+      0.004048610188320361,
+      9.644706292425013
+    ],
+    "numpy 2 threads": [
+      19.546005149282287,
+      19.546005149282287,
+      17.169895707609474,
+      0.0017127195794195548,
+      34.292771410616496
+    ],
+    "torch 2 threads": [
+      18.380578342266336,
+      18.380578342266336,
+      16.088164837814094,
+      0.0024087520100114844,
+      32.76594450262158
+    ]
+  },
+  "summary": {
+    "numpy 2 threads": {
+      "v0.2.0 sum (net W)": 42.65447043535151,
+      "package (net W)": 18.006405317160027,
+      "psys (net W)": 24.648065118191482,
+      "v0.2.0 / package": 2.3688498444885044
+    },
+    "torch 2 threads": {
+      "v0.2.0 sum (net W)": 39.96221672034064,
+      "package (net W)": 16.840978510144076,
+      "psys (net W)": 23.121238210196566,
+      "v0.2.0 / package": 2.3729153680868134
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "model": "scdt_ns",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "energy": [
+      0.9,
+      0.95,
+      0.99
+    ],
+    "include_mass": [
+      false,
+      true
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "energy": 0.9,
+        "include_mass": false
+      },
+      "val_acc": 0.4822222222222222,
+      "train_seconds": 18.476891983000087,
+      "train_kwh": 0.0003261257858623265,
+      "train_kg_co2e": 0.00022548695572885703,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 33.02,
+      "train_kwh_cpu_time": 1.719791666666667e-05,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "energy": 0.9,
+        "include_mass": true
+      },
+      "val_acc": 0.5407407407407407,
+      "train_seconds": 18.37696612800005,
+      "train_kwh": 0.0003251398176700631,
+      "train_kg_co2e": 0.000224805246475076,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 32.95000000000002,
+      "train_kwh_cpu_time": 1.716145833333334e-05,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "energy": 0.95,
+        "include_mass": false
+      },
+      "val_acc": 0.482962962962963,
+      "train_seconds": 18.471565862000034,
+      "train_kwh": 0.0003275408984631685,
+      "train_kg_co2e": 0.0002264653801473178,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 33.19999999999999,
+      "train_kwh_cpu_time": 1.7291666666666662e-05,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "energy": 0.95,
+        "include_mass": true
+      },
+      "val_acc": 0.5451851851851852,
+      "train_seconds": 18.510543599000016,
+      "train_kwh": 0.00032753619435507144,
+      "train_kg_co2e": 0.0002264621276752343,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 33.170000000000016,
+      "train_kwh_cpu_time": 1.7276041666666674e-05,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "energy": 0.99,
+        "include_mass": false
+      },
+      "val_acc": 0.48444444444444446,
+      "train_seconds": 18.67894098599993,
+      "train_kwh": 0.00033234682672684916,
+      "train_kg_co2e": 0.0002297882518140375,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 33.69,
+      "train_kwh_cpu_time": 1.7546874999999998e-05,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    },
+    {
+      "params": {
+        "energy": 0.99,
+        "include_mass": true
+      },
+      "val_acc": 0.5444444444444444,
+      "train_seconds": 19.128523736000034,
+      "train_kwh": 0.00034014741825924165,
+      "train_kg_co2e": 0.00023518166660604052,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 34.5,
+      "train_kwh_cpu_time": 1.796875e-05,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null
+    }
+  ],
+  "chosen": {
+    "energy": 0.9,
+    "include_mass": true
+  },
+  "chosen_val_acc": 0.5407407407407407,
+  "tuning_kwh_total": 0.0019788369413367203,
+  "tuning_cpu_seconds_total": 200.53000000000003,
+  "threads": 2,
+  "machine": {
+    "label": "epyc-7b12-8t",
+    "cpu_model": "AMD EPYC 7B12",
+    "physical_cores": 4,
+    "logical_cpus": 8,
+    "usable_cpus": 8,
+    "threads_limit": 2,
+    "ram_gb": 54.8,
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "virtualised": true,
+    "rapl": "absent",
+    "codecarbon_assumed_tdp_w": 240.0,
+    "known_chip": "EPYC 7B12",
+    "watts_per_thread": 1.875,
+    "watts_per_thread_source": "AMD (64C/128T, default TDP 240 W)",
+    "idle_watts": null
+  },
+  "created_unix": 1793898478
+}

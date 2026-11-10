@@ -1,0 +1,142 @@
+{
+  "model": "svm",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "C": [
+      1.0,
+      10.0,
+      100.0
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "C": 1.0
+      },
+      "val_acc": 0.5311111111111111,
+      "train_seconds": 2.5873723820000123,
+      "train_kwh": 1.7627563530293704e-05,
+      "train_kg_co2e": 1.21878913280439e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 2.6000000000000005,
+      "train_kwh_cpu_time": 2.708333333333334e-06,
+      "train_rapl_kwh_gross": 1.0446123333333333e-05,
+      "train_rapl_kwh_net": 8.704052567150741e-06,
+      "train_idle_watts": 2.4238701788296746,
+      "train_psys_kwh_gross": 2.0053964722222222e-05,
+      "train_psys_kwh_net": 1.181483866052837e-05,
+      "train_psys_idle_watts": 11.463697312549316
+    },
+    {
+      "params": {
+        "C": 10.0
+      },
+      "val_acc": 0.54,
+      "train_seconds": 2.2337402480000037,
+      "train_kwh": 1.4629710612539701e-05,
+      "train_kg_co2e": 1.0115142844326688e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 2.2500000000000018,
+      "train_kwh_cpu_time": 2.343750000000002e-06,
+      "train_rapl_kwh_gross": 8.42830638888889e-06,
+      "train_rapl_kwh_net": 6.924335173783664e-06,
+      "train_idle_watts": 2.4238701788296746,
+      "train_psys_kwh_gross": 1.6401359166666668e-05,
+      "train_psys_kwh_net": 9.28832525613031e-06,
+      "train_psys_idle_watts": 11.463697312549316
+    },
+    {
+      "params": {
+        "C": 100.0
+      },
+      "val_acc": 0.5385185185185185,
+      "train_seconds": 2.219292620000033,
+      "train_kwh": 1.4630403874180048e-05,
+      "train_kg_co2e": 1.0115622173050702e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 2.2300000000000004,
+      "train_kwh_cpu_time": 2.322916666666667e-06,
+      "train_rapl_kwh_gross": 8.458230555555556e-06,
+      "train_rapl_kwh_net": 6.963986888968096e-06,
+      "train_idle_watts": 2.4238701788296746,
+      "train_psys_kwh_gross": 1.634201972222222e-05,
+      "train_psys_kwh_net": 9.274992265651413e-06,
+      "train_psys_idle_watts": 11.463697312549316
+    }
+  ],
+  "chosen": {
+    "C": 10.0
+  },
+  "chosen_val_acc": 0.54,
+  "tuning_kwh_total": 4.688767801701345e-05,
+  "tuning_cpu_seconds_total": 7.080000000000003,
+  "threads": 2,
+  "machine": {
+    "label": "i3-1115g4-ubuntu",
+    "cpu_model": "11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz",
+    "physical_cores": 2,
+    "logical_cpus": 4,
+    "usable_cpus": 4,
+    "threads_limit": 2,
+    "ram_gb": 12.2,
+    "os": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "virtualised": false,
+    "rapl": "readable",
+    "rapl_domains": [
+      "package-0 (intel-rapl:0)"
+    ],
+    "psys_domains": [
+      "psys (intel-rapl:1)"
+    ],
+    "powercap_zones": [
+      {
+        "zone": "intel-rapl-mmio:0",
+        "name": "package-0",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:0",
+        "name": "package-0",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:0:0",
+        "name": "core",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:0:1",
+        "name": "uncore",
+        "readable": true
+      },
+      {
+        "zone": "intel-rapl:1",
+        "name": "psys",
+        "readable": true
+      }
+    ],
+    "codecarbon_assumed_tdp_w": 28.0,
+    "known_chip": "i3-1115G4",
+    "watts_per_thread": 3.75,
+    "watts_per_thread_source": "Intel ARK (base TDP 15 W, 2C/4T)",
+    "idle_watts": 2.4238701788296746,
+    "psys_idle_watts": 11.463697312549316
+  },
+  "created_unix": 1794320974
+}
