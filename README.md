@@ -104,6 +104,12 @@ python scripts/run_all.py --with-tuning    # about 2 hours on a 4-thread laptop
 The run can be stopped and restarted; finished jobs are skipped. Results go to
 `results/<machine>/`, and `scripts/summarize.py` rebuilds `reports/`.
 
+To reproduce the published numbers, open [`notebooks/reproduce.ipynb`](notebooks/reproduce.ipynb)
+(Colab or local Jupyter). It checks the data file, runs the benchmark into a new
+`results/repro-<machine>/` folder and compares the accuracy with the reference runs
+(`scripts/compare_runs.py`): SVM, SCDT-NS and LOT-NS should match to 0.1 point, the neural
+models within about 1.5.
+
 Without the data, `configs/smoke_synthetic.yaml` runs the whole pipeline on a
 synthetic dataset (marked as synthetic in every record; its numbers mean nothing
 about BdSL).
@@ -116,10 +122,10 @@ and [`docs/RUN_ON_UBUNTU_USB.md`](docs/RUN_ON_UBUNTU_USB.md) (measured energy ne
 ```
 src/greensign/   data loading, preprocessing, splits, models, energy meter, hardware info
 configs/         one YAML per model, plus a synthetic smoke test
-scripts/         run_all, tune, run_experiment, summarize, rapl_check, plots
+scripts/         run_all, tune, run_experiment, summarize, compare_runs, rapl_check, plots
 results/         one JSON per run, per machine (archive_*: earlier rounds)
 reports/         tables and plots
-notebooks/       landmark extraction on Kaggle / Colab
+notebooks/       reproduce.ipynb, landmark extraction on Kaggle / Colab
 tests/           unit and end-to-end tests, incl. equivalence with PyTransKit
 ```
 
