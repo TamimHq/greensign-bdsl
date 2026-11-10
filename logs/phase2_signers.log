@@ -1,0 +1,18 @@
+=== 22:26:53 start: configs/clips_bilstm.yaml
+{
+  "run_id": "clips-bilstm-35b085b4b252",
+  "accuracy_mean": 0.6056237347270039,
+  "accuracy_std": 0.047162124607148415,
+  "train_kwh_mean": 0.002351895646463189,
+  "n_samples": 9307
+}
+=== 22:51:32 done: configs/clips_bilstm.yaml (exit 0)
+=== 22:51:32 start: configs/clips_transformer.yaml
+{
+  "run_id": "clips-transformer-45c83b0f7721",
+  "accuracy_mean": 0.8180579996775154,
+  "accuracy_std": 0.022219937762765245,
+  "train_kwh_mean": 0.0032446163123635474,
+  "n_samples": 9307
+}
+=== 23:24:49 done: configs/clips_transformer.yaml (exit 0)

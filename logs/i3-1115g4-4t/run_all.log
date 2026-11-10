@@ -1,0 +1,309 @@
+
+=== [1/26] 20:26:44 start: tune
+machine i3-1115g4-4t (11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz), threads 2, RAPL absent
+train 5839 clips (11 signers) | val 1350 clips ['U12', 'U14', 'U3'] | test signers ['U13', 'U17', 'U2', 'U4'] untouched
+  svm {'C': 1.0}: val 0.531, 2s, 0.016 Wh
+  svm {'C': 10.0}: val 0.540, 2s, 0.013 Wh
+  svm {'C': 100.0}: val 0.539, 2s, 0.013 Wh
+=> svm: chosen {'C': 10.0} (val 0.540); tuning energy 0.04 Wh
+   config check: matches configs/clips_svm.yaml
+  scdt_ns {'energy': 0.9, 'include_mass': False}: val 0.482, 22s, 0.155 Wh
+  scdt_ns {'energy': 0.9, 'include_mass': True}: val 0.541, 20s, 0.143 Wh
+  scdt_ns {'energy': 0.95, 'include_mass': False}: val 0.483, 20s, 0.142 Wh
+  scdt_ns {'energy': 0.95, 'include_mass': True}: val 0.545, 19s, 0.141 Wh
+  scdt_ns {'energy': 0.99, 'include_mass': False}: val 0.484, 20s, 0.140 Wh
+  scdt_ns {'energy': 0.99, 'include_mass': True}: val 0.544, 20s, 0.141 Wh
+=> scdt_ns: chosen {'energy': 0.9, 'include_mass': True} (val 0.541); tuning energy 0.86 Wh
+   config check: matches configs/clips_scdt_ns.yaml
+  lot_ns {'time_weight': 0.5}: val 0.535, 22s, 0.114 Wh
+  lot_ns {'time_weight': 1.0}: val 0.521, 10s, 0.077 Wh
+  lot_ns {'time_weight': 2.0}: val 0.539, 9s, 0.069 Wh
+  lot_ns {'time_weight': 4.0}: val 0.542, 11s, 0.082 Wh
+=> lot_ns: chosen {'time_weight': 2.0} (val 0.539); tuning energy 0.34 Wh
+   config check: matches configs/clips_lot_ns.yaml
+  bilstm {'max_epochs': 30}: val 0.515, 126s, 0.955 Wh
+  bilstm {'max_epochs': 60}: val 0.509, 248s, 1.840 Wh
+  bilstm {'max_epochs': 100}: val 0.524, 414s, 3.067 Wh
+=> bilstm: chosen {'max_epochs': 100} (val 0.524); tuning energy 5.86 Wh
+   config check: MISMATCH (tuned, config): {'max_epochs': (100, 60)}
+  transformer {'max_epochs': 30}: val 0.665, 117s, 0.871 Wh
+  transformer {'max_epochs': 60}: val 0.682, 234s, 1.728 Wh
+  transformer {'max_epochs': 100}: val 0.690, 389s, 2.893 Wh
+=> transformer: chosen {'max_epochs': 100} (val 0.690); tuning energy 5.49 Wh
+   config check: MISMATCH (tuned, config): {'max_epochs': (100, 60)}
+=== done in 1826s (exit 0): tune
+
+=== [2/26] 20:57:10 start: final: svm
+{
+  "run_id": "final-svm-96c3162e8302",
+  "accuracy_mean": 0.7115203021718602,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.1839078240742653e-05,
+  "train_cpu_seconds_mean": 3.3229166666666665,
+  "n_samples": 9307
+}
+=== done in 87s (exit 0): final: svm
+
+=== [3/26] 20:58:37 start: final: scdt_ns
+{
+  "run_id": "final-scdt_ns-ceec01b174da",
+  "accuracy_mean": 0.6496694995278565,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.0001952599677781042,
+  "train_cpu_seconds_mean": 40.869791666666664,
+  "n_samples": 9307
+}
+=== done in 210s (exit 0): final: scdt_ns
+
+=== [4/26] 21:02:07 start: final: lot_ns
+{
+  "run_id": "final-lot_ns-a684ec3e5d7a",
+  "accuracy_mean": 0.5761724897702235,
+  "accuracy_std": 0.001738331919607696,
+  "train_kwh_mean": 9.410545879606819e-05,
+  "train_cpu_seconds_mean": 18.828125,
+  "n_samples": 9307
+}
+=== done in 117s (exit 0): final: lot_ns
+
+=== [5/26] 21:04:03 start: final: bilstm
+{
+  "run_id": "final-bilstm-a7f8b525cf70",
+  "accuracy_mean": 0.6803588290840415,
+  "accuracy_std": 0.011686545933734332,
+  "train_kwh_mean": 0.002256700810090115,
+  "train_cpu_seconds_mean": 604.3697916666666,
+  "n_samples": 9307
+}
+=== done in 947s (exit 0): final: bilstm
+
+=== [6/26] 21:19:50 start: final: transformer
+{
+  "run_id": "final-transformer-72daa0fb7dd4",
+  "accuracy_mean": 0.8389990557129368,
+  "accuracy_std": 0.00038550357928598136,
+  "train_kwh_mean": 0.0021380543233330104,
+  "train_cpu_seconds_mean": 570.1145833333334,
+  "n_samples": 9307
+}
+=== done in 897s (exit 0): final: transformer
+
+=== [7/26] 21:34:48 start: recordings: svm split.protocol=recordings
+{
+  "run_id": "final-svm-1c17567fce82",
+  "accuracy_mean": 0.6791825831287369,
+  "accuracy_std": 0.015921552157864876,
+  "train_kwh_mean": 2.3796882500228775e-05,
+  "train_cpu_seconds_mean": 3.5416666666666665,
+  "n_samples": 9307
+}
+=== done in 82s (exit 0): recordings: svm split.protocol=recordings
+
+=== [8/26] 21:36:10 start: recordings: scdt_ns split.protocol=recordings
+{
+  "run_id": "final-scdt_ns-278e6a4a9e92",
+  "accuracy_mean": 0.5836036266730956,
+  "accuracy_std": 0.015287413505291659,
+  "train_kwh_mean": 0.00020460346046123664,
+  "train_cpu_seconds_mean": 43.713541666666664,
+  "n_samples": 9307
+}
+=== done in 203s (exit 0): recordings: scdt_ns split.protocol=recordings
+
+=== [9/26] 21:39:33 start: recordings: lot_ns split.protocol=recordings
+{
+  "run_id": "final-lot_ns-ecb372d6c4bd",
+  "accuracy_mean": 0.5022487309859138,
+  "accuracy_std": 0.03042856426774003,
+  "train_kwh_mean": 9.755015009236933e-05,
+  "train_cpu_seconds_mean": 19.963541666666668,
+  "n_samples": 9307
+}
+=== done in 113s (exit 0): recordings: lot_ns split.protocol=recordings
+
+=== [10/26] 21:41:26 start: recordings: bilstm split.protocol=recordings
+{
+  "run_id": "final-bilstm-9160e7ef6c36",
+  "accuracy_mean": 0.6952970801382549,
+  "accuracy_std": 0.008445459969518433,
+  "train_kwh_mean": 0.002311942902409879,
+  "train_cpu_seconds_mean": 617.8697916666666,
+  "n_samples": 9307
+}
+=== done in 968s (exit 0): recordings: bilstm split.protocol=recordings
+
+=== [11/26] 21:57:34 start: recordings: transformer split.protocol=recordings
+{
+  "run_id": "final-transformer-2d0aebd5043e",
+  "accuracy_mean": 0.8299662179741397,
+  "accuracy_std": 0.019039538571177884,
+  "train_kwh_mean": 0.0022126367782371466,
+  "train_cpu_seconds_mean": 590.5260416666666,
+  "n_samples": 9307
+}
+=== done in 926s (exit 0): recordings: transformer split.protocol=recordings
+
+=== [12/26] 22:12:59 start: folds: svm name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+{
+  "run_id": "fold0-svm-56535b823daf",
+  "accuracy_mean": 0.7762931034482758,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.165246833348982e-05,
+  "train_cpu_seconds_mean": 3.28125,
+  "n_samples": 9307
+}
+=== done in 39s (exit 0): folds: svm name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+
+=== [13/26] 22:13:39 start: folds: svm name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+{
+  "run_id": "fold1-svm-814fac56d1db",
+  "accuracy_mean": 0.7349117920148561,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.385725166708563e-05,
+  "train_cpu_seconds_mean": 3.578125,
+  "n_samples": 9307
+}
+=== done in 38s (exit 0): folds: svm name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+
+=== [14/26] 22:14:16 start: folds: svm name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+{
+  "run_id": "fold2-svm-6c59e3fbad6c",
+  "accuracy_mean": 0.5789821546596167,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.7046703055010583e-05,
+  "train_cpu_seconds_mean": 3.859375,
+  "n_samples": 9307
+}
+=== done in 34s (exit 0): folds: svm name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+
+=== [15/26] 22:14:50 start: folds: svm name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+{
+  "run_id": "fold3-svm-f20b4293d78f",
+  "accuracy_mean": 0.8346927678085916,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 3.372561611064518e-05,
+  "train_cpu_seconds_mean": 4.1875,
+  "n_samples": 9307
+}
+=== done in 46s (exit 0): folds: svm name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+
+=== [16/26] 22:15:36 start: folds: svm name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+{
+  "run_id": "fold4-svm-b1b8023b7804",
+  "accuracy_mean": 0.7332883187035787,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.5990483333467457e-05,
+  "train_cpu_seconds_mean": 3.890625,
+  "n_samples": 9307
+}
+=== done in 35s (exit 0): folds: svm name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+
+=== [17/26] 22:16:11 start: folds: scdt_ns name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+{
+  "run_id": "fold0-scdt_ns-58ac07d97d71",
+  "accuracy_mean": 0.7413793103448276,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.0002110016330547572,
+  "train_cpu_seconds_mean": 45.90625,
+  "n_samples": 9307
+}
+=== done in 85s (exit 0): folds: scdt_ns name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+
+=== [18/26] 22:17:36 start: folds: scdt_ns name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+{
+  "run_id": "fold1-scdt_ns-325871254b94",
+  "accuracy_mean": 0.6025998142989787,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.0001982595777773533,
+  "train_cpu_seconds_mean": 41.828125,
+  "n_samples": 9307
+}
+=== done in 81s (exit 0): folds: scdt_ns name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+
+=== [19/26] 22:18:57 start: folds: scdt_ns name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+{
+  "run_id": "fold2-scdt_ns-079f66a7a602",
+  "accuracy_mean": 0.5796430931923331,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.00022376557250020868,
+  "train_cpu_seconds_mean": 47.15625,
+  "n_samples": 9307
+}
+=== done in 73s (exit 0): folds: scdt_ns name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+
+=== [20/26] 22:20:10 start: folds: scdt_ns name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+{
+  "run_id": "fold3-scdt_ns-05d1dd7485dc",
+  "accuracy_mean": 0.7922784121805329,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.00019808586444688923,
+  "train_cpu_seconds_mean": 41.265625,
+  "n_samples": 9307
+}
+=== done in 75s (exit 0): folds: scdt_ns name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+
+=== [21/26] 22:21:25 start: folds: scdt_ns name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+{
+  "run_id": "fold4-scdt_ns-fa6966e5d217",
+  "accuracy_mean": 0.6718433490884538,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.00020946168944223166,
+  "train_cpu_seconds_mean": 44.421875,
+  "n_samples": 9307
+}
+=== done in 70s (exit 0): folds: scdt_ns name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+
+=== [22/26] 22:22:35 start: folds: lot_ns name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+{
+  "run_id": "fold0-lot_ns-6020686d1dff",
+  "accuracy_mean": 0.6168103448275862,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 8.620879750076501e-05,
+  "train_cpu_seconds_mean": 17.5,
+  "n_samples": 9307
+}
+=== done in 48s (exit 0): folds: lot_ns name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+
+=== [23/26] 22:23:24 start: folds: lot_ns name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+{
+  "run_id": "fold1-lot_ns-2076c7ad9649",
+  "accuracy_mean": 0.5608170844939647,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 9.87762725008092e-05,
+  "train_cpu_seconds_mean": 20.3125,
+  "n_samples": 9307
+}
+=== done in 48s (exit 0): folds: lot_ns name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+
+=== [24/26] 22:24:12 start: folds: lot_ns name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+{
+  "run_id": "fold2-lot_ns-54c8a3e63d36",
+  "accuracy_mean": 0.5386649041639128,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 9.670287388871386e-05,
+  "train_cpu_seconds_mean": 19.4375,
+  "n_samples": 9307
+}
+=== done in 42s (exit 0): folds: lot_ns name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+
+=== [25/26] 22:24:54 start: folds: lot_ns name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+{
+  "run_id": "fold3-lot_ns-9dede735dc50",
+  "accuracy_mean": 0.7411636759108211,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.00010045884027823708,
+  "train_cpu_seconds_mean": 20.875,
+  "n_samples": 9307
+}
+=== done in 46s (exit 0): folds: lot_ns name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+
+=== [26/26] 22:25:40 start: folds: lot_ns name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+{
+  "run_id": "fold4-lot_ns-7385eae94ad4",
+  "accuracy_mean": 0.611748818365969,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 8.94349819441289e-05,
+  "train_cpu_seconds_mean": 17.234375,
+  "n_samples": 9307
+}
+=== done in 41s (exit 0): folds: lot_ns name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]

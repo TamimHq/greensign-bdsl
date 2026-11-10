@@ -1,0 +1,9 @@
+train 5839 clips (11 signers) | val 1350 clips ['U12', 'U14', 'U3'] | test signers ['U13', 'U17', 'U2', 'U4'] untouched
+  bilstm {'max_epochs': 30}: val 0.496, 166s, 0.816 Wh
+  bilstm {'max_epochs': 60}: val 0.528, 289s, 1.430 Wh
+  bilstm {'max_epochs': 100}: val 0.495, 472s, 2.338 Wh
+=> bilstm: chosen {'max_epochs': 60} (val 0.528); tuning energy 4.58 Wh
+  transformer {'max_epochs': 30}: val 0.666, 143s, 0.709 Wh
+  transformer {'max_epochs': 60}: val 0.683, 295s, 1.463 Wh
+  transformer {'max_epochs': 100}: val 0.687, 499s, 2.469 Wh
+=> transformer: chosen {'max_epochs': 60} (val 0.683); tuning energy 4.64 Wh

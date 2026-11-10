@@ -1,0 +1,41 @@
+machine: xeon-2.10ghz-2t | Intel(R) Xeon(R) Processor @ 2.10GHz | 2 CPUs | 8.4 GB | threads used: 2 | RAPL: absent | watts/thread: None
+1 jobs, 0 already done, 1 to run
+
+  [    ] tune
+
+=== [1/1] 13:02:57 start: tune
+machine xeon-2.10ghz-2t (Intel(R) Xeon(R) Processor @ 2.10GHz), threads 2, RAPL absent
+train 5839 clips (11 signers) | val 1350 clips ['U12', 'U14', 'U3'] | test signers ['U13', 'U17', 'U2', 'U4'] untouched
+  svm {'C': 1.0}: val 0.531, 3s, 0.012 Wh
+  svm {'C': 10.0}: val 0.540, 3s, 0.012 Wh
+  svm {'C': 100.0}: val 0.539, 4s, 0.014 Wh
+=> svm: chosen {'C': 10.0} (val 0.540); tuning energy 0.04 Wh
+   config check: matches configs/clips_svm.yaml
+  scdt_ns {'energy': 0.9, 'include_mass': False}: val 0.482, 24s, 0.107 Wh
+  scdt_ns {'energy': 0.9, 'include_mass': True}: val 0.541, 34s, 0.148 Wh
+  scdt_ns {'energy': 0.95, 'include_mass': False}: val 0.483, 23s, 0.105 Wh
+  scdt_ns {'energy': 0.95, 'include_mass': True}: val 0.545, 36s, 0.160 Wh
+  scdt_ns {'energy': 0.99, 'include_mass': False}: val 0.484, 35s, 0.151 Wh
+  scdt_ns {'energy': 0.99, 'include_mass': True}: val 0.544, 22s, 0.103 Wh
+=> scdt_ns: chosen {'energy': 0.9, 'include_mass': True} (val 0.541); tuning energy 0.77 Wh
+   config check: MISMATCH (tuned, config): {'energy': (0.9, 0.99)}
+  lot_ns {'time_weight': 0.5}: val 0.535, 16s, 0.077 Wh
+  lot_ns {'time_weight': 1.0}: val 0.521, 17s, 0.083 Wh
+  lot_ns {'time_weight': 2.0}: val 0.539, 16s, 0.076 Wh
+  lot_ns {'time_weight': 4.0}: val 0.542, 19s, 0.090 Wh
+=> lot_ns: chosen {'time_weight': 2.0} (val 0.539); tuning energy 0.33 Wh
+   config check: matches configs/clips_lot_ns.yaml
+  bilstm {'max_epochs': 30}: val 0.496, 132s, 0.648 Wh
+  bilstm {'max_epochs': 60}: val 0.528, 253s, 1.254 Wh
+  bilstm {'max_epochs': 100}: val 0.495, 426s, 2.113 Wh
+=> bilstm: chosen {'max_epochs': 60} (val 0.528); tuning energy 4.02 Wh
+   config check: matches configs/clips_bilstm.yaml
+  transformer {'max_epochs': 30}: val 0.666, 117s, 0.582 Wh
+  transformer {'max_epochs': 60}: val 0.683, 231s, 1.143 Wh
+  transformer {'max_epochs': 100}: val 0.687, 376s, 1.863 Wh
+=> transformer: chosen {'max_epochs': 60} (val 0.683); tuning energy 3.59 Wh
+   config check: matches configs/clips_transformer.yaml
+=== done in 1871s (exit 0): tune
+
+all jobs finished in 31.2 min
+no real-data results found

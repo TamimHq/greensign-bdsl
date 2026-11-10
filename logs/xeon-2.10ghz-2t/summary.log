@@ -1,0 +1,9 @@
+# BdSLW60 results
+
+## xeon-2.10ghz-2t
+
+CPU: Intel(R) Xeon(R) Processor @ 2.10GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+

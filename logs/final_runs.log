@@ -1,0 +1,225 @@
+=== 00:04:50 start: configs/clips_svm.yaml split.protocol=signers
+{
+  "run_id": "final-svm-fb96892f35dd",
+  "accuracy_mean": 0.7115203021718602,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.5791409666490476e-05,
+  "n_samples": 9307
+}
+=== 00:07:12 done: configs/clips_svm.yaml split.protocol=signers (exit 0)
+=== 00:07:12 start: configs/clips_scdt_ns.yaml split.protocol=signers
+{
+  "run_id": "final-scdt_ns-526f34c14723",
+  "accuracy_mean": 0.5953729933899906,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 9.570542879036219e-05,
+  "n_samples": 9307
+}
+=== 00:11:18 done: configs/clips_scdt_ns.yaml split.protocol=signers (exit 0)
+=== 00:11:18 start: configs/clips_lot_ns.yaml split.protocol=signers
+{
+  "run_id": "final-lot_ns-6f8cb1709436",
+  "accuracy_mean": 0.5761724897702235,
+  "accuracy_std": 0.001738331919607696,
+  "train_kwh_mean": 7.567609121803054e-05,
+  "n_samples": 9307
+}
+=== 00:13:38 done: configs/clips_lot_ns.yaml split.protocol=signers (exit 0)
+=== 00:13:38 start: configs/clips_bilstm.yaml split.protocol=signers
+{
+  "run_id": "final-bilstm-e27279529c22",
+  "accuracy_mean": 0.6694995278564684,
+  "accuracy_std": 0.010111664088265046,
+  "train_kwh_mean": 0.001702897420165856,
+  "n_samples": 9307
+}
+=== 00:31:16 done: configs/clips_bilstm.yaml split.protocol=signers (exit 0)
+=== 00:31:16 start: configs/clips_transformer.yaml split.protocol=signers
+{
+  "run_id": "final-transformer-dc30e9fc294b",
+  "accuracy_mean": 0.8421466792571608,
+  "accuracy_std": 0.0013538440772808806,
+  "train_kwh_mean": 0.0017584376730854171,
+  "n_samples": 9307
+}
+=== 00:49:25 done: configs/clips_transformer.yaml split.protocol=signers (exit 0)
+=== 00:49:25 start: configs/clips_svm.yaml split.protocol=recordings
+{
+  "run_id": "final-svm-f42cd213d58d",
+  "accuracy_mean": 0.6791825831287369,
+  "accuracy_std": 0.015921552157864876,
+  "train_kwh_mean": 2.5853217734566652e-05,
+  "n_samples": 9307
+}
+=== 00:51:34 done: configs/clips_svm.yaml split.protocol=recordings (exit 0)
+=== 00:51:34 start: configs/clips_scdt_ns.yaml split.protocol=recordings
+{
+  "run_id": "final-scdt_ns-438043937536",
+  "accuracy_mean": 0.4662878373982758,
+  "accuracy_std": 0.03687732842543697,
+  "train_kwh_mean": 9.401451511921085e-05,
+  "n_samples": 9307
+}
+=== 00:55:25 done: configs/clips_scdt_ns.yaml split.protocol=recordings (exit 0)
+=== 00:55:25 start: configs/clips_lot_ns.yaml split.protocol=recordings
+{
+  "run_id": "final-lot_ns-dd2e04e65f9b",
+  "accuracy_mean": 0.5022487309859138,
+  "accuracy_std": 0.03042856426774003,
+  "train_kwh_mean": 8.42436836274665e-05,
+  "n_samples": 9307
+}
+=== 00:57:48 done: configs/clips_lot_ns.yaml split.protocol=recordings (exit 0)
+=== 00:57:48 start: configs/clips_bilstm.yaml split.protocol=recordings
+{
+  "run_id": "final-bilstm-b2908954aeda",
+  "accuracy_mean": 0.6873701497366872,
+  "accuracy_std": 0.01922956346367809,
+  "train_kwh_mean": 0.001688373303508871,
+  "n_samples": 9307
+}
+=== 01:15:17 done: configs/clips_bilstm.yaml split.protocol=recordings (exit 0)
+=== 01:15:17 start: configs/clips_transformer.yaml split.protocol=recordings
+{
+  "run_id": "final-transformer-6790720ca3c6",
+  "accuracy_mean": 0.8308449146509186,
+  "accuracy_std": 0.020431019980824142,
+  "train_kwh_mean": 0.0018175316371213557,
+  "n_samples": 9307
+}
+=== 01:34:03 done: configs/clips_transformer.yaml split.protocol=recordings (exit 0)
+=== 01:34:03 start: configs/clips_svm.yaml name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+{
+  "run_id": "fold0-svm-e36c06b04c37",
+  "accuracy_mean": 0.7762931034482758,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.2642279251440742e-05,
+  "n_samples": 9307
+}
+=== 01:34:59 done: configs/clips_svm.yaml name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16] (exit 0)
+=== 01:34:59 start: configs/clips_svm.yaml name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+{
+  "run_id": "fold1-svm-52913f1dc196",
+  "accuracy_mean": 0.7349117920148561,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.4693643868215125e-05,
+  "n_samples": 9307
+}
+=== 01:35:54 done: configs/clips_svm.yaml name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18] (exit 0)
+=== 01:35:54 start: configs/clips_svm.yaml name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+{
+  "run_id": "fold2-svm-1c8df4a5aa47",
+  "accuracy_mean": 0.5789821546596167,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.665346305567062e-05,
+  "n_samples": 9307
+}
+=== 01:36:40 done: configs/clips_svm.yaml name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14] (exit 0)
+=== 01:36:40 start: configs/clips_svm.yaml name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+{
+  "run_id": "fold3-svm-c6589bc31b42",
+  "accuracy_mean": 0.8346927678085916,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.588908426621536e-05,
+  "n_samples": 9307
+}
+=== 01:37:30 done: configs/clips_svm.yaml name=fold3 seeds=[0] split.test_signers=[U3,U5,U9] (exit 0)
+=== 01:37:30 start: configs/clips_svm.yaml name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+{
+  "run_id": "fold4-svm-f5c28e9689a9",
+  "accuracy_mean": 0.7332883187035787,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 2.7547664560151506e-05,
+  "n_samples": 9307
+}
+=== 01:38:16 done: configs/clips_svm.yaml name=fold4 seeds=[0] split.test_signers=[U2,U13,U17] (exit 0)
+=== 01:38:16 start: configs/clips_scdt_ns.yaml name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+{
+  "run_id": "fold0-scdt_ns-12a1cba27c82",
+  "accuracy_mean": 0.6409482758620689,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 8.784563941263076e-05,
+  "n_samples": 9307
+}
+=== 01:39:48 done: configs/clips_scdt_ns.yaml name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16] (exit 0)
+=== 01:39:48 start: configs/clips_scdt_ns.yaml name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+{
+  "run_id": "fold1-scdt_ns-fbead892082c",
+  "accuracy_mean": 0.5181058495821727,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 8.809794414386661e-05,
+  "n_samples": 9307
+}
+=== 01:41:12 done: configs/clips_scdt_ns.yaml name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18] (exit 0)
+=== 01:41:12 start: configs/clips_scdt_ns.yaml name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+{
+  "run_id": "fold2-scdt_ns-b08db7e39a3f",
+  "accuracy_mean": 0.5499008592200926,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 9.790378550352627e-05,
+  "n_samples": 9307
+}
+=== 01:42:26 done: configs/clips_scdt_ns.yaml name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14] (exit 0)
+=== 01:42:26 start: configs/clips_scdt_ns.yaml name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+{
+  "run_id": "fold3-scdt_ns-d9bdd99f3c6d",
+  "accuracy_mean": 0.7243066884176182,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 9.546180435592559e-05,
+  "n_samples": 9307
+}
+=== 01:43:49 done: configs/clips_scdt_ns.yaml name=fold3 seeds=[0] split.test_signers=[U3,U5,U9] (exit 0)
+=== 01:43:49 start: configs/clips_scdt_ns.yaml name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+{
+  "run_id": "fold4-scdt_ns-2a4e9f776fdf",
+  "accuracy_mean": 0.62525320729237,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.00010444794814719411,
+  "n_samples": 9307
+}
+=== 01:45:06 done: configs/clips_scdt_ns.yaml name=fold4 seeds=[0] split.test_signers=[U2,U13,U17] (exit 0)
+=== 01:45:06 start: configs/clips_lot_ns.yaml name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+{
+  "run_id": "fold0-lot_ns-8a9dca288128",
+  "accuracy_mean": 0.6168103448275862,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 7.279142059229328e-05,
+  "n_samples": 9307
+}
+=== 01:46:09 done: configs/clips_lot_ns.yaml name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16] (exit 0)
+=== 01:46:09 start: configs/clips_lot_ns.yaml name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+{
+  "run_id": "fold1-lot_ns-f6e55b42ee46",
+  "accuracy_mean": 0.5608170844939647,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 8.40356345650936e-05,
+  "n_samples": 9307
+}
+=== 01:47:10 done: configs/clips_lot_ns.yaml name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18] (exit 0)
+=== 01:47:10 start: configs/clips_lot_ns.yaml name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+{
+  "run_id": "fold2-lot_ns-cd227deb3189",
+  "accuracy_mean": 0.5386649041639128,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 8.003482712815323e-05,
+  "n_samples": 9307
+}
+=== 01:48:02 done: configs/clips_lot_ns.yaml name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14] (exit 0)
+=== 01:48:02 start: configs/clips_lot_ns.yaml name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+{
+  "run_id": "fold3-lot_ns-9d37dd3d3f1d",
+  "accuracy_mean": 0.7411636759108211,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 8.317592671788653e-05,
+  "n_samples": 9307
+}
+=== 01:48:57 done: configs/clips_lot_ns.yaml name=fold3 seeds=[0] split.test_signers=[U3,U5,U9] (exit 0)
+=== 01:48:57 start: configs/clips_lot_ns.yaml name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+{
+  "run_id": "fold4-lot_ns-594ae889edf0",
+  "accuracy_mean": 0.611748818365969,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 6.780977554450316e-05,
+  "n_samples": 9307
+}
+=== 01:49:45 done: configs/clips_lot_ns.yaml name=fold4 seeds=[0] split.test_signers=[U2,U13,U17] (exit 0)

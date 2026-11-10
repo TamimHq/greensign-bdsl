@@ -1,0 +1,34 @@
+# BdSLW60 results
+
+## i3-1115g4-4t
+
+CPU: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transformer | unseen signers | 83.9% ± 0.0% | 0.831 | 0.594 | cpu_time | 570.1 | 287.0 | 0.310 | 0.150 | 0.36 |
+| SVM | unseen signers | 71.2% ± 0.0% | 0.703 | 0.003 | cpu_time | 3.3 | 3.3 | 2.923 | 2.814 | 37.15 |
+| Bi-LSTM | unseen signers | 68.0% ± 1.2% | 0.669 | 0.630 | cpu_time | 604.4 | 303.8 | 0.355 | 0.172 | 1.03 |
+| SCDT-NS | unseen signers | 65.0% ± 0.0% | 0.640 | 0.043 | cpu_time | 40.9 | 27.5 | 7.890 | 5.555 | 120.96 |
+| LOT-NS | unseen signers | 57.6% ± 0.2% | 0.558 | 0.020 | cpu_time | 18.8 | 12.0 | 4.887 | 3.138 | 206.34 |
+| SVM | unseen signers, 5-fold rotation | 73.2% ± 8.5% | 0.727 | 0.004 | cpu_time | 3.8 | 3.8 | 3.125 | 3.004 | 39.00 |
+| SCDT-NS | unseen signers, 5-fold rotation | 67.8% ± 8.1% | 0.663 | 0.046 | cpu_time | 44.1 | 29.3 | 8.028 | 5.623 | 135.48 |
+| LOT-NS | unseen signers, 5-fold rotation | 61.4% ± 7.0% | 0.594 | 0.020 | cpu_time | 19.1 | 12.3 | 4.803 | 3.092 | 214.46 |
+| Transformer | held-out recordings | 83.0% ± 1.9% | 0.817 | 0.615 | cpu_time | 590.5 | 297.2 | 0.306 | 0.149 | 0.36 |
+| Bi-LSTM | held-out recordings | 69.5% ± 0.8% | 0.679 | 0.644 | cpu_time | 617.9 | 311.0 | 0.352 | 0.171 | 1.03 |
+| SVM | held-out recordings | 67.9% ± 1.6% | 0.667 | 0.004 | cpu_time | 3.5 | 3.6 | 3.063 | 2.938 | 39.22 |
+| SCDT-NS | held-out recordings | 58.4% ± 1.5% | 0.546 | 0.046 | cpu_time | 43.7 | 29.1 | 7.957 | 5.584 | 152.06 |
+| LOT-NS | held-out recordings | 50.2% ± 3.0% | 0.480 | 0.021 | cpu_time | 20.0 | 12.7 | 4.784 | 3.102 | 214.62 |
+
+## xeon-2.10ghz-2t
+
+CPU: Intel(R) Xeon(R) Processor @ 2.10GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Across machines (unseen signers)
+
+| Model | i3-1115g4-4t: acc / CPU-s / Wh | xeon-2.10ghz-2t: acc / CPU-s / Wh |
+| --- | --- | --- |
+

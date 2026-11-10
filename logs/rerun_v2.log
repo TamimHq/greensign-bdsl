@@ -1,0 +1,37 @@
+machine: xeon-2.10ghz-2t | Intel(R) Xeon(R) Processor @ 2.10GHz | 2 CPUs | 8.4 GB | threads used: 2 | RAPL: absent | watts/thread: None
+26 jobs, 0 already done, 26 to run
+
+  [    ] tune
+  [    ] final: svm
+  [    ] final: scdt_ns
+  [    ] final: lot_ns
+  [    ] final: bilstm
+  [    ] final: transformer
+  [    ] recordings: svm split.protocol=recordings
+  [    ] recordings: scdt_ns split.protocol=recordings
+  [    ] recordings: lot_ns split.protocol=recordings
+  [    ] recordings: bilstm split.protocol=recordings
+  [    ] recordings: transformer split.protocol=recordings
+  [    ] folds: svm name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+  [    ] folds: svm name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+  [    ] folds: svm name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+  [    ] folds: svm name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+  [    ] folds: svm name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+  [    ] folds: scdt_ns name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+  [    ] folds: scdt_ns name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+  [    ] folds: scdt_ns name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+  [    ] folds: scdt_ns name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+  [    ] folds: scdt_ns name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+  [    ] folds: lot_ns name=fold0 seeds=[0] split.test_signers=[U4,U6,U11,U16]
+  [    ] folds: lot_ns name=fold1 seeds=[0] split.test_signers=[U1,U10,U15,U18]
+  [    ] folds: lot_ns name=fold2 seeds=[0] split.test_signers=[U7,U8,U12,U14]
+  [    ] folds: lot_ns name=fold3 seeds=[0] split.test_signers=[U3,U5,U9]
+  [    ] folds: lot_ns name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+
+=== [1/26] 13:01:15 start: tune
+machine xeon-2.10ghz-2t (Intel(R) Xeon(R) Processor @ 2.10GHz), threads 2, RAPL absent
+train 5839 clips (11 signers) | val 1350 clips ['U12', 'U14', 'U3'] | test signers ['U13', 'U17', 'U2', 'U4'] untouched
+  svm {'C': 1.0}: val 0.531, 3s, 0.012 Wh
+  svm {'C': 10.0}: val 0.540, 3s, 0.015 Wh
+  svm {'C': 100.0}: val 0.539, 3s, 0.013 Wh
+=> svm: chosen {'C': 100.0} (val 0.539); tuning energy 0.04 Wh
