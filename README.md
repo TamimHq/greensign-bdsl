@@ -60,7 +60,7 @@ CodeCarbon estimates only, so this section is about accuracy and size.
 | SCDT-NS | 43.7% | 51.6% | 59.7% | 65.0% |
 | LOT-NS | 45.5% | 52.1% | 55.7% | 57.6% |
 
-I expected the transport models to hold up better with little data. They don't:
+I expected the transport models to hold up better with little data. They don't
 at 10% they are level with the Bi-LSTM and well behind the transformer and SVM.
 The transformer leads at every size.
 
