@@ -48,10 +48,31 @@ CPU: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz; threads: 2.
 | Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transformer | unseen signers | 84.2% ± 0.1% | 0.835 | 0.833 | rapl | 406.2 | 202.7 | 0.424 | 0.099 | 0.36 |
+| Transformer | unseen signers (50% data) | 80.7% ± 0.5% | 0.799 | 0.423 | rapl | 204.4 | 102.1 | 0.431 | 0.099 | 0.36 |
+| Transformer | unseen signers (25% data) | 76.6% ± 1.3% | 0.758 | 0.210 | rapl | 103.0 | 51.5 | 0.430 | 0.099 | 0.36 |
 | SVM | unseen signers | 71.2% ± 0.0% | 0.703 | 0.012 | rapl | 3.5 | 3.5 | 7.777 | 2.574 | 37.15 |
+| SVM | unseen signers (50% data) | 69.0% ± 1.0% | 0.681 | 0.004 | rapl | 1.3 | 1.2 | 4.793 | 1.662 | 22.78 |
 | Bi-LSTM | unseen signers | 66.9% ± 1.0% | 0.658 | 1.038 | rapl | 492.6 | 245.6 | 0.656 | 0.163 | 1.03 |
+| Transformer | unseen signers (10% data) | 65.6% ± 1.0% | 0.644 | 0.086 | rapl | 40.7 | 20.5 | 0.418 | 0.096 | 0.36 |
+| SVM | unseen signers (25% data) | 65.4% ± 0.8% | 0.644 | 0.001 | rapl | 0.5 | 0.5 | 2.698 | 0.932 | 12.86 |
 | SCDT-NS | unseen signers | 65.0% ± 0.0% | 0.640 | 0.094 | rapl | 38.1 | 21.2 | 14.776 | 3.538 | 120.96 |
+| Bi-LSTM | unseen signers (50% data) | 64.3% ± 0.3% | 0.632 | 0.532 | rapl | 255.7 | 127.5 | 0.669 | 0.170 | 1.03 |
+| SCDT-NS | unseen signers (max 20 dims) | 63.4% ± 0.0% | 0.634 | 0.086 | rapl | 35.3 | 19.8 | 12.210 | 3.003 | 69.12 |
+| LOT-NS | unseen signers (max 20 dims) | 60.1% ± 0.3% | 0.597 | 0.043 | rapl | 18.8 | 9.9 | 7.332 | 1.720 | 34.77 |
+| SCDT-NS | unseen signers (50% data) | 59.7% ± 1.2% | 0.587 | 0.025 | rapl | 9.5 | 5.8 | 14.825 | 3.590 | 69.12 |
+| Bi-LSTM | unseen signers (25% data) | 58.1% ± 1.7% | 0.569 | 0.264 | rapl | 128.8 | 64.3 | 0.651 | 0.169 | 1.03 |
+| SVM | unseen signers (10% data) | 57.7% ± 0.4% | 0.568 | 0.000 | rapl | 0.1 | 0.1 | 0.972 | 0.309 | 5.48 |
 | LOT-NS | unseen signers | 57.6% ± 0.2% | 0.558 | 0.042 | rapl | 18.8 | 9.9 | 9.206 | 2.377 | 206.34 |
+| LOT-NS | unseen signers (50% data) | 55.7% ± 0.4% | 0.543 | 0.028 | rapl | 12.6 | 6.5 | 7.911 | 1.888 | 103.71 |
+| LOT-NS | unseen signers (max 10 dims) | 55.6% ± 0.5% | 0.549 | 0.042 | rapl | 19.1 | 10.0 | 6.974 | 1.710 | 17.41 |
+| LOT-NS | unseen signers (25% data) | 52.1% ± 0.6% | 0.505 | 0.021 | rapl | 9.6 | 4.8 | 7.554 | 1.730 | 52.04 |
+| SCDT-NS | unseen signers (max 10 dims) | 52.1% ± 0.0% | 0.516 | 0.088 | rapl | 36.1 | 20.1 | 12.868 | 3.229 | 34.56 |
+| SCDT-NS | unseen signers (25% data) | 51.6% ± 1.4% | 0.504 | 0.008 | rapl | 3.1 | 2.1 | 14.254 | 3.563 | 38.02 |
+| LOT-NS | unseen signers (max 5 dims) | 48.0% ± 0.1% | 0.463 | 0.043 | rapl | 19.0 | 10.0 | 7.018 | 1.705 | 8.74 |
+| Bi-LSTM | unseen signers (10% data) | 45.7% ± 0.4% | 0.442 | 0.111 | rapl | 51.6 | 25.8 | 0.667 | 0.167 | 1.03 |
+| LOT-NS | unseen signers (10% data) | 45.5% ± 1.0% | 0.434 | 0.008 | rapl | 3.8 | 1.8 | 6.734 | 1.666 | 20.86 |
+| SCDT-NS | unseen signers (max 5 dims) | 44.8% ± 0.0% | 0.427 | 0.095 | rapl | 38.7 | 21.6 | 12.278 | 3.120 | 17.28 |
+| SCDT-NS | unseen signers (10% data) | 43.7% ± 1.8% | 0.420 | 0.002 | rapl | 1.0 | 0.7 | 14.326 | 3.622 | 24.19 |
 | SVM | unseen signers, 5-fold rotation | 73.2% ± 8.5% | 0.727 | 0.013 | rapl | 3.8 | 3.8 | 8.261 | 2.843 | 39.00 |
 | SCDT-NS | unseen signers, 5-fold rotation | 67.8% ± 8.1% | 0.663 | 0.094 | rapl | 37.8 | 21.0 | 14.301 | 3.429 | 135.48 |
 | LOT-NS | unseen signers, 5-fold rotation | 61.4% ± 7.0% | 0.594 | 0.047 | rapl | 19.3 | 10.2 | 9.489 | 2.333 | 214.46 |

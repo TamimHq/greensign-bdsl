@@ -1,0 +1,359 @@
+machine: i3-1115g4-ubuntu | 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz | 4 CPUs | 12.2 GB | threads used: 2 | RAPL: readable | watts/thread: 3.75
+21 jobs, 0 already done, 21 to run
+
+  [    ] sizes: svm name=size split.train_fraction=0.1
+  [    ] sizes: svm name=size split.train_fraction=0.25
+  [    ] sizes: svm name=size split.train_fraction=0.5
+  [    ] sizes: scdt_ns name=size split.train_fraction=0.1
+  [    ] sizes: scdt_ns name=size split.train_fraction=0.25
+  [    ] sizes: scdt_ns name=size split.train_fraction=0.5
+  [    ] sizes: lot_ns name=size split.train_fraction=0.1
+  [    ] sizes: lot_ns name=size split.train_fraction=0.25
+  [    ] sizes: lot_ns name=size split.train_fraction=0.5
+  [    ] sizes: bilstm name=size split.train_fraction=0.1
+  [    ] sizes: bilstm name=size split.train_fraction=0.25
+  [    ] sizes: bilstm name=size split.train_fraction=0.5
+  [    ] sizes: transformer name=size split.train_fraction=0.1
+  [    ] sizes: transformer name=size split.train_fraction=0.25
+  [    ] sizes: transformer name=size split.train_fraction=0.5
+  [    ] compress: scdt_ns name=compress model_params.max_dim=5
+  [    ] compress: scdt_ns name=compress model_params.max_dim=10
+  [    ] compress: scdt_ns name=compress model_params.max_dim=20
+  [    ] compress: lot_ns name=compress model_params.max_dim=5
+  [    ] compress: lot_ns name=compress model_params.max_dim=10
+  [    ] compress: lot_ns name=compress model_params.max_dim=20
+
+=== [1/21] 13:57:24 start: sizes: svm name=size split.train_fraction=0.1
+{
+  "run_id": "size-svm-23ab55dadcfa",
+  "accuracy_mean": 0.5769593956562795,
+  "accuracy_std": 0.004079786401263995,
+  "train_kwh_mean": 1.0065923217715892e-06,
+  "train_cpu_seconds_mean": 0.1466666666666677,
+  "n_samples": 9307
+}
+=== done in 34s (exit 0): sizes: svm name=size split.train_fraction=0.1
+
+=== [2/21] 13:57:58 start: sizes: svm name=size split.train_fraction=0.25
+{
+  "run_id": "size-svm-202d547e15ee",
+  "accuracy_mean": 0.6540761724897702,
+  "accuracy_std": 0.00795981656682516,
+  "train_kwh_mean": 2.917494466182577e-06,
+  "train_cpu_seconds_mean": 0.4500000000000008,
+  "n_samples": 9307
+}
+=== done in 44s (exit 0): sizes: svm name=size split.train_fraction=0.25
+
+=== [3/21] 13:58:42 start: sizes: svm name=size split.train_fraction=0.5
+{
+  "run_id": "size-svm-47ffcfc08935",
+  "accuracy_mean": 0.6904312244255587,
+  "accuracy_std": 0.009693965120827536,
+  "train_kwh_mean": 7.809028841726144e-06,
+  "train_cpu_seconds_mean": 1.2533333333333363,
+  "n_samples": 9307
+}
+=== done in 54s (exit 0): sizes: svm name=size split.train_fraction=0.5
+
+=== [4/21] 13:59:36 start: sizes: scdt_ns name=size split.train_fraction=0.1
+{
+  "run_id": "size-scdt_ns-2de8f2d742e5",
+  "accuracy_mean": 0.4373622914699402,
+  "accuracy_std": 0.017843166880453346,
+  "train_kwh_mean": 4.790074750332266e-06,
+  "train_cpu_seconds_mean": 0.9833333333333322,
+  "n_samples": 9307
+}
+=== done in 91s (exit 0): sizes: scdt_ns name=size split.train_fraction=0.1
+
+=== [5/21] 14:01:07 start: sizes: scdt_ns name=size split.train_fraction=0.25
+{
+  "run_id": "size-scdt_ns-e4cbe514e277",
+  "accuracy_mean": 0.5162102612527543,
+  "accuracy_std": 0.01430697913423169,
+  "train_kwh_mean": 1.4604279738235051e-05,
+  "train_cpu_seconds_mean": 3.1233333333333384,
+  "n_samples": 9307
+}
+=== done in 93s (exit 0): sizes: scdt_ns name=size split.train_fraction=0.25
+
+=== [6/21] 14:02:40 start: sizes: scdt_ns name=size split.train_fraction=0.5
+{
+  "run_id": "size-scdt_ns-913c6d598ab2",
+  "accuracy_mean": 0.597261567516525,
+  "accuracy_std": 0.01202499307201324,
+  "train_kwh_mean": 4.38552678606701e-05,
+  "train_cpu_seconds_mean": 9.46666666666667,
+  "n_samples": 9307
+}
+=== done in 105s (exit 0): sizes: scdt_ns name=size split.train_fraction=0.5
+
+=== [7/21] 14:04:25 start: sizes: lot_ns name=size split.train_fraction=0.1
+{
+  "run_id": "size-lot_ns-eccafb8fb160",
+  "accuracy_mean": 0.45546112684922885,
+  "accuracy_std": 0.010418110899235356,
+  "train_kwh_mean": 1.374623449152628e-05,
+  "train_cpu_seconds_mean": 3.7666666666666626,
+  "n_samples": 9307
+}
+=== done in 57s (exit 0): sizes: lot_ns name=size split.train_fraction=0.1
+
+=== [8/21] 14:05:22 start: sizes: lot_ns name=size split.train_fraction=0.25
+{
+  "run_id": "size-lot_ns-96e974a877ae",
+  "accuracy_mean": 0.5209316965690903,
+  "accuracy_std": 0.005988762225508491,
+  "train_kwh_mean": 3.682333281325113e-05,
+  "train_cpu_seconds_mean": 9.576666666666668,
+  "n_samples": 9307
+}
+=== done in 67s (exit 0): sizes: lot_ns name=size split.train_fraction=0.25
+
+=== [9/21] 14:06:28 start: sizes: lot_ns name=size split.train_fraction=0.5
+{
+  "run_id": "size-lot_ns-efc1ccc37fc0",
+  "accuracy_mean": 0.5568146049732453,
+  "accuracy_std": 0.004451411905486615,
+  "train_kwh_mean": 4.959930392924362e-05,
+  "train_cpu_seconds_mean": 12.616666666666667,
+  "n_samples": 9307
+}
+=== done in 75s (exit 0): sizes: lot_ns name=size split.train_fraction=0.5
+
+=== [10/21] 14:07:43 start: sizes: bilstm name=size split.train_fraction=0.1
+{
+  "run_id": "size-bilstm-f217926ecc25",
+  "accuracy_mean": 0.45719231979855207,
+  "accuracy_std": 0.0036436376779320724,
+  "train_kwh_mean": 0.00019650824136765218,
+  "train_cpu_seconds_mean": 51.576666666666675,
+  "n_samples": 9307
+}
+=== done in 109s (exit 0): sizes: bilstm name=size split.train_fraction=0.1
+
+=== [11/21] 14:09:31 start: sizes: bilstm name=size split.train_fraction=0.25
+{
+  "run_id": "size-bilstm-ede7ca01b551",
+  "accuracy_mean": 0.5805791627321372,
+  "accuracy_std": 0.01684052137160269,
+  "train_kwh_mean": 0.00047639142627454566,
+  "train_cpu_seconds_mean": 128.77999999999997,
+  "n_samples": 9307
+}
+=== done in 224s (exit 0): sizes: bilstm name=size split.train_fraction=0.25
+
+=== [12/21] 14:13:16 start: sizes: bilstm name=size split.train_fraction=0.5
+{
+  "run_id": "size-bilstm-681393739309",
+  "accuracy_mean": 0.643216871262197,
+  "accuracy_std": 0.003233024643401693,
+  "train_kwh_mean": 0.0009480388018141252,
+  "train_cpu_seconds_mean": 255.66000000000005,
+  "n_samples": 9307
+}
+=== done in 414s (exit 0): sizes: bilstm name=size split.train_fraction=0.5
+
+=== [13/21] 14:20:09 start: sizes: transformer name=size split.train_fraction=0.1
+{
+  "run_id": "size-transformer-7910b9b20352",
+  "accuracy_mean": 0.6564368901479383,
+  "accuracy_std": 0.010032972899281867,
+  "train_kwh_mean": 0.00015262431513172204,
+  "train_cpu_seconds_mean": 40.74,
+  "n_samples": 9307
+}
+=== done in 91s (exit 0): sizes: transformer name=size split.train_fraction=0.1
+
+=== [14/21] 14:21:41 start: sizes: transformer name=size split.train_fraction=0.25
+{
+  "run_id": "size-transformer-7eb01334b075",
+  "accuracy_mean": 0.7661315706641486,
+  "accuracy_std": 0.01347793142335952,
+  "train_kwh_mean": 0.00037858279436118954,
+  "train_cpu_seconds_mean": 103.01,
+  "n_samples": 9307
+}
+=== done in 185s (exit 0): sizes: transformer name=size split.train_fraction=0.25
+
+=== [15/21] 14:24:45 start: sizes: transformer name=size split.train_fraction=0.5
+{
+  "run_id": "size-transformer-612b75fb1d52",
+  "accuracy_mean": 0.807050676739062,
+  "accuracy_std": 0.004599193955367474,
+  "train_kwh_mean": 0.0007569272028714642,
+  "train_cpu_seconds_mean": 204.41999999999996,
+  "n_samples": 9307
+}
+=== done in 336s (exit 0): sizes: transformer name=size split.train_fraction=0.5
+
+=== [16/21] 14:30:22 start: compress: scdt_ns name=compress model_params.max_dim=5
+{
+  "run_id": "compress-scdt_ns-5a0157e6736c",
+  "accuracy_mean": 0.4475920679886685,
+  "accuracy_std": 5.551115123125783e-17,
+  "train_kwh_mean": 0.00016535494479494664,
+  "train_cpu_seconds_mean": 38.663333333333334,
+  "n_samples": 9307
+}
+=== done in 144s (exit 0): compress: scdt_ns name=compress model_params.max_dim=5
+
+=== [17/21] 14:32:45 start: compress: scdt_ns name=compress model_params.max_dim=10
+{
+  "run_id": "compress-scdt_ns-f5343fa3b336",
+  "accuracy_mean": 0.5207743153918791,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.0001547290651425672,
+  "train_cpu_seconds_mean": 36.09666666666667,
+  "n_samples": 9307
+}
+=== done in 141s (exit 0): compress: scdt_ns name=compress model_params.max_dim=10
+
+=== [18/21] 14:35:07 start: compress: scdt_ns name=compress model_params.max_dim=20
+{
+  "run_id": "compress-scdt_ns-1cacab3cde1d",
+  "accuracy_mean": 0.6340887629839471,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.00015080752095751628,
+  "train_cpu_seconds_mean": 35.29666666666666,
+  "n_samples": 9307
+}
+=== done in 136s (exit 0): compress: scdt_ns name=compress model_params.max_dim=20
+
+=== [19/21] 14:37:23 start: compress: lot_ns name=compress model_params.max_dim=5
+{
+  "run_id": "compress-lot_ns-c448cf39c288",
+  "accuracy_mean": 0.4795404469625433,
+  "accuracy_std": 0.0008024896936721238,
+  "train_kwh_mean": 7.652852238521509e-05,
+  "train_cpu_seconds_mean": 19.003333333333334,
+  "n_samples": 9307
+}
+=== done in 82s (exit 0): compress: lot_ns name=compress model_params.max_dim=5
+
+=== [20/21] 14:38:45 start: compress: lot_ns name=compress model_params.max_dim=10
+{
+  "run_id": "compress-lot_ns-813b12eaa955",
+  "accuracy_mean": 0.5564998426188228,
+  "accuracy_std": 0.004820079581716561,
+  "train_kwh_mean": 7.620035718492158e-05,
+  "train_cpu_seconds_mean": 19.079999999999995,
+  "n_samples": 9307
+}
+=== done in 82s (exit 0): compress: lot_ns name=compress model_params.max_dim=10
+
+=== [21/21] 14:40:07 start: compress: lot_ns name=compress model_params.max_dim=20
+{
+  "run_id": "compress-lot_ns-2af3e78cf3fb",
+  "accuracy_mean": 0.6010387157695939,
+  "accuracy_std": 0.002698525055001921,
+  "train_kwh_mean": 7.521947105046975e-05,
+  "train_cpu_seconds_mean": 18.8,
+  "n_samples": 9307
+}
+=== done in 82s (exit 0): compress: lot_ns name=compress model_params.max_dim=20
+
+all jobs finished in 44.1 min
+# BdSLW60 results
+
+## epyc-7b12-8t
+
+CPU: AMD EPYC 7B12; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transformer | unseen signers | 84.0% ± 0.4% | 0.833 | 0.265 | cpu_time | 508.7 | 254.2 | 0.085 | 0.088 | 0.36 |
+| SVM | unseen signers | 71.2% ± 0.0% | 0.703 | 0.002 | cpu_time | 3.7 | 3.7 | 1.739 | 3.323 | 37.16 |
+| Bi-LSTM | unseen signers | 67.1% ± 1.2% | 0.660 | 0.300 | cpu_time | 575.6 | 287.4 | 0.193 | 0.191 | 1.03 |
+| SCDT-NS | unseen signers | 65.0% ± 0.0% | 0.640 | 0.023 | cpu_time | 44.7 | 24.6 | 2.603 | 2.793 | 120.96 |
+| LOT-NS | unseen signers | 57.6% ± 0.2% | 0.558 | 0.016 | cpu_time | 30.2 | 15.6 | 2.348 | 2.327 | 206.34 |
+| SVM | unseen signers, 5-fold rotation | 73.2% ± 8.5% | 0.727 | 0.002 | cpu_time | 4.2 | 4.2 | 1.967 | 3.761 | 39.00 |
+| SCDT-NS | unseen signers, 5-fold rotation | 67.8% ± 8.1% | 0.663 | 0.025 | cpu_time | 47.2 | 26.0 | 2.855 | 3.026 | 135.48 |
+| LOT-NS | unseen signers, 5-fold rotation | 61.4% ± 7.0% | 0.594 | 0.016 | cpu_time | 31.6 | 16.4 | 2.431 | 2.404 | 214.46 |
+| Transformer | held-out recordings | 83.1% ± 2.1% | 0.820 | 0.284 | cpu_time | 546.1 | 273.0 | 0.092 | 0.095 | 0.36 |
+| Bi-LSTM | held-out recordings | 68.9% ± 1.9% | 0.666 | 0.322 | cpu_time | 619.0 | 309.2 | 0.200 | 0.198 | 1.03 |
+| SVM | held-out recordings | 67.9% ± 1.6% | 0.667 | 0.002 | cpu_time | 4.2 | 4.2 | 1.985 | 3.797 | 39.22 |
+| SCDT-NS | held-out recordings | 58.4% ± 1.5% | 0.546 | 0.026 | cpu_time | 49.0 | 26.9 | 2.975 | 3.147 | 152.06 |
+| LOT-NS | held-out recordings | 50.2% ± 3.0% | 0.480 | 0.018 | cpu_time | 34.1 | 17.7 | 2.383 | 2.361 | 214.62 |
+
+## i3-1115g4-4t
+
+CPU: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transformer | unseen signers | 83.9% ± 0.0% | 0.831 | 0.594 | cpu_time | 570.1 | 287.0 | 0.310 | 0.150 | 0.36 |
+| SVM | unseen signers | 71.2% ± 0.0% | 0.703 | 0.003 | cpu_time | 3.3 | 3.3 | 2.923 | 2.814 | 37.15 |
+| Bi-LSTM | unseen signers | 68.0% ± 1.2% | 0.669 | 0.630 | cpu_time | 604.4 | 303.8 | 0.355 | 0.172 | 1.03 |
+| SCDT-NS | unseen signers | 65.0% ± 0.0% | 0.640 | 0.043 | cpu_time | 40.9 | 27.5 | 7.890 | 5.555 | 120.96 |
+| LOT-NS | unseen signers | 57.6% ± 0.2% | 0.558 | 0.020 | cpu_time | 18.8 | 12.0 | 4.887 | 3.138 | 206.34 |
+| SVM | unseen signers, 5-fold rotation | 73.2% ± 8.5% | 0.727 | 0.004 | cpu_time | 3.8 | 3.8 | 3.125 | 3.004 | 39.00 |
+| SCDT-NS | unseen signers, 5-fold rotation | 67.8% ± 8.1% | 0.663 | 0.046 | cpu_time | 44.1 | 29.3 | 8.028 | 5.623 | 135.48 |
+| LOT-NS | unseen signers, 5-fold rotation | 61.4% ± 7.0% | 0.594 | 0.020 | cpu_time | 19.1 | 12.3 | 4.803 | 3.092 | 214.46 |
+| Transformer | held-out recordings | 83.0% ± 1.9% | 0.817 | 0.615 | cpu_time | 590.5 | 297.2 | 0.306 | 0.149 | 0.36 |
+| Bi-LSTM | held-out recordings | 69.5% ± 0.8% | 0.679 | 0.644 | cpu_time | 617.9 | 311.0 | 0.352 | 0.171 | 1.03 |
+| SVM | held-out recordings | 67.9% ± 1.6% | 0.667 | 0.004 | cpu_time | 3.5 | 3.6 | 3.063 | 2.938 | 39.22 |
+| SCDT-NS | held-out recordings | 58.4% ± 1.5% | 0.546 | 0.046 | cpu_time | 43.7 | 29.1 | 7.957 | 5.584 | 152.06 |
+| LOT-NS | held-out recordings | 50.2% ± 3.0% | 0.480 | 0.021 | cpu_time | 20.0 | 12.7 | 4.784 | 3.102 | 214.62 |
+
+## i3-1115g4-ubuntu
+
+CPU: 11th Gen Intel(R) Core(TM) i3-1115G4 @ 3.00GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transformer | unseen signers | 84.2% ± 0.1% | 0.835 | 0.833 | rapl | 406.2 | 202.7 | 0.424 | 0.099 | 0.36 |
+| Transformer | unseen signers (50% data) | 80.7% ± 0.5% | 0.799 | 0.423 | rapl | 204.4 | 102.1 | 0.431 | 0.099 | 0.36 |
+| Transformer | unseen signers (25% data) | 76.6% ± 1.3% | 0.758 | 0.210 | rapl | 103.0 | 51.5 | 0.430 | 0.099 | 0.36 |
+| SVM | unseen signers | 71.2% ± 0.0% | 0.703 | 0.012 | rapl | 3.5 | 3.5 | 7.777 | 2.574 | 37.15 |
+| SVM | unseen signers (50% data) | 69.0% ± 1.0% | 0.681 | 0.004 | rapl | 1.3 | 1.2 | 4.793 | 1.662 | 22.78 |
+| Bi-LSTM | unseen signers | 66.9% ± 1.0% | 0.658 | 1.038 | rapl | 492.6 | 245.6 | 0.656 | 0.163 | 1.03 |
+| Transformer | unseen signers (10% data) | 65.6% ± 1.0% | 0.644 | 0.086 | rapl | 40.7 | 20.5 | 0.418 | 0.096 | 0.36 |
+| SVM | unseen signers (25% data) | 65.4% ± 0.8% | 0.644 | 0.001 | rapl | 0.5 | 0.5 | 2.698 | 0.932 | 12.86 |
+| SCDT-NS | unseen signers | 65.0% ± 0.0% | 0.640 | 0.094 | rapl | 38.1 | 21.2 | 14.776 | 3.538 | 120.96 |
+| Bi-LSTM | unseen signers (50% data) | 64.3% ± 0.3% | 0.632 | 0.532 | rapl | 255.7 | 127.5 | 0.669 | 0.170 | 1.03 |
+| SCDT-NS | unseen signers (max 20 dims) | 63.4% ± 0.0% | 0.634 | 0.086 | rapl | 35.3 | 19.8 | 12.210 | 3.003 | 69.12 |
+| LOT-NS | unseen signers (max 20 dims) | 60.1% ± 0.3% | 0.597 | 0.043 | rapl | 18.8 | 9.9 | 7.332 | 1.720 | 34.77 |
+| SCDT-NS | unseen signers (50% data) | 59.7% ± 1.2% | 0.587 | 0.025 | rapl | 9.5 | 5.8 | 14.825 | 3.590 | 69.12 |
+| Bi-LSTM | unseen signers (25% data) | 58.1% ± 1.7% | 0.569 | 0.264 | rapl | 128.8 | 64.3 | 0.651 | 0.169 | 1.03 |
+| SVM | unseen signers (10% data) | 57.7% ± 0.4% | 0.568 | 0.000 | rapl | 0.1 | 0.1 | 0.972 | 0.309 | 5.48 |
+| LOT-NS | unseen signers | 57.6% ± 0.2% | 0.558 | 0.042 | rapl | 18.8 | 9.9 | 9.206 | 2.377 | 206.34 |
+| LOT-NS | unseen signers (50% data) | 55.7% ± 0.4% | 0.543 | 0.028 | rapl | 12.6 | 6.5 | 7.911 | 1.888 | 103.71 |
+| LOT-NS | unseen signers (max 10 dims) | 55.6% ± 0.5% | 0.549 | 0.042 | rapl | 19.1 | 10.0 | 6.974 | 1.710 | 17.41 |
+| LOT-NS | unseen signers (25% data) | 52.1% ± 0.6% | 0.505 | 0.021 | rapl | 9.6 | 4.8 | 7.554 | 1.730 | 52.04 |
+| SCDT-NS | unseen signers (max 10 dims) | 52.1% ± 0.0% | 0.516 | 0.088 | rapl | 36.1 | 20.1 | 12.868 | 3.229 | 34.56 |
+| SCDT-NS | unseen signers (25% data) | 51.6% ± 1.4% | 0.504 | 0.008 | rapl | 3.1 | 2.1 | 14.254 | 3.563 | 38.02 |
+| LOT-NS | unseen signers (max 5 dims) | 48.0% ± 0.1% | 0.463 | 0.043 | rapl | 19.0 | 10.0 | 7.018 | 1.705 | 8.74 |
+| Bi-LSTM | unseen signers (10% data) | 45.7% ± 0.4% | 0.442 | 0.111 | rapl | 51.6 | 25.8 | 0.667 | 0.167 | 1.03 |
+| LOT-NS | unseen signers (10% data) | 45.5% ± 1.0% | 0.434 | 0.008 | rapl | 3.8 | 1.8 | 6.734 | 1.666 | 20.86 |
+| SCDT-NS | unseen signers (max 5 dims) | 44.8% ± 0.0% | 0.427 | 0.095 | rapl | 38.7 | 21.6 | 12.278 | 3.120 | 17.28 |
+| SCDT-NS | unseen signers (10% data) | 43.7% ± 1.8% | 0.420 | 0.002 | rapl | 1.0 | 0.7 | 14.326 | 3.622 | 24.19 |
+| SVM | unseen signers, 5-fold rotation | 73.2% ± 8.5% | 0.727 | 0.013 | rapl | 3.8 | 3.8 | 8.261 | 2.843 | 39.00 |
+| SCDT-NS | unseen signers, 5-fold rotation | 67.8% ± 8.1% | 0.663 | 0.094 | rapl | 37.8 | 21.0 | 14.301 | 3.429 | 135.48 |
+| LOT-NS | unseen signers, 5-fold rotation | 61.4% ± 7.0% | 0.594 | 0.047 | rapl | 19.3 | 10.2 | 9.489 | 2.333 | 214.46 |
+| Transformer | held-out recordings | 83.1% ± 2.0% | 0.821 | 0.845 | rapl | 415.9 | 207.5 | 0.400 | 0.093 | 0.36 |
+| Bi-LSTM | held-out recordings | 69.2% ± 2.5% | 0.669 | 1.056 | rapl | 506.0 | 252.3 | 0.579 | 0.150 | 1.03 |
+| SVM | held-out recordings | 67.9% ± 1.6% | 0.667 | 0.012 | rapl | 3.8 | 3.8 | 8.108 | 2.720 | 39.22 |
+| SCDT-NS | held-out recordings | 58.4% ± 1.5% | 0.546 | 0.095 | rapl | 38.6 | 21.5 | 13.966 | 3.327 | 152.06 |
+| LOT-NS | held-out recordings | 50.2% ± 3.0% | 0.480 | 0.047 | rapl | 20.4 | 10.7 | 9.379 | 2.323 | 214.62 |
+
+## xeon-2.10ghz-2t
+
+CPU: Intel(R) Xeon(R) Processor @ 2.10GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## xeon-2.30ghz-2t
+
+CPU: Intel(R) Xeon(R) Processor @ 2.30GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Across machines (unseen signers)
+
+| Model | epyc-7b12-8t: acc / CPU-s / Wh | i3-1115g4-4t: acc / CPU-s / Wh | i3-1115g4-ubuntu: acc / CPU-s / Wh | xeon-2.10ghz-2t: acc / CPU-s / Wh | xeon-2.30ghz-2t: acc / CPU-s / Wh |
+| --- | --- | --- | --- | --- | --- |
+

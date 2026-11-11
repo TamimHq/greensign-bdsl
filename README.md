@@ -43,43 +43,59 @@ All numbers: [`reports/results.md`](reports/results.md). Plots are in `reports/`
 
 ## Less data, smaller models
 
-Two follow-up experiments, run on the 2-core cloud VM (`xeon-2.30ghz-2t`). Its
-full-data accuracy matches the laptop exactly, but its energy figures are
-CodeCarbon estimates only, so this section is about accuracy and size.
+Two follow-up experiments on the same laptop setup (Ubuntu, RAPL, 2 threads). I
+also ran them on the 2-core cloud VM, which gives the same accuracy to the decimal
+(one Bi-LSTM cell differs by 0.2 points); its figures are in `reports/` too.
 
 **Less training data.** Same test signers, but each model trains on a random 10%,
 25% or 50% of the training clips (all 14 training signers kept, 3 seeds).
 
-![Learning curves](reports/learning_curves_xeon-2.30ghz-2t.png)
+![Learning curves](reports/learning_curves_i3-1115g4-ubuntu.png)
 
 | Model | 10% | 25% | 50% | 100% |
 | --- | --- | --- | --- | --- |
 | Transformer | 65.6% | 76.6% | 80.7% | 84.2% |
 | SVM | 57.7% | 65.4% | 69.0% | 71.2% |
-| Bi-LSTM | 45.7% | 58.3% | 64.3% | 66.9% |
+| Bi-LSTM | 45.7% | 58.1% | 64.3% | 66.9% |
 | SCDT-NS | 43.7% | 51.6% | 59.7% | 65.0% |
 | LOT-NS | 45.5% | 52.1% | 55.7% | 57.6% |
 
 I expected the transport models to hold up better with little data. They don't
 at 10% they are level with the Bi-LSTM and well behind the transformer and SVM.
-The transformer leads at every size.
 
-**Smaller transport models.** Each class subspace capped at 5, 10 or 20 directions.
+Putting accuracy against measured training energy makes the picture sharper:
 
-![Size vs accuracy](reports/transport_size_xeon-2.30ghz-2t.png)
+![Accuracy vs training energy](reports/accuracy_vs_train_energy_sizes_i3-1115g4-ubuntu.png)
 
-| Model | Cap | Size | Accuracy |
-| --- | --- | --- | --- |
-| SCDT-NS | 20 | 69 MB | 63.4% (full: 65.0%, 121 MB) |
-| LOT-NS | 20 | 35 MB | 60.1% (full: 57.6%, 206 MB) |
-| LOT-NS | 10 | 17 MB | 55.6% |
+Two models make up the whole best-accuracy-for-the-energy frontier. Below about
+0.01 Wh it is the SVM, and above it the transformer. The SVM on half the data
+(69.0%, 0.004 Wh) beats the full SCDT-NS (65.0%, 0.094 Wh) for 25 times less
+energy. The transport models are far cheaper to train than the neural ones, but
+on these pooled-landmark features the SVM is cheaper still and more accurate. If
+the transport methods are to earn a place, it has to be through something else
+(better features or a different input than landmarks, say), and that is now the
+main open question.
+
+**Smaller transport models.** Each class subspace capped at 5, 10 or 20 directions
+(full data).
+
+![Size vs accuracy](reports/transport_size_i3-1115g4-ubuntu.png)
+
+| Model | Cap | Size | Accuracy | Per 1,000 predictions |
+| --- | --- | --- | --- | --- |
+| SCDT-NS | full | 121 MB | 65.0% | 14.8 mWh |
+| SCDT-NS | 20 | 69 MB | 63.4% | 12.2 mWh |
+| LOT-NS | full | 206 MB | 57.6% | 9.2 mWh |
+| LOT-NS | 20 | 35 MB | 60.1% | 7.3 mWh |
+| LOT-NS | 10 | 17 MB | 55.6% | 7.0 mWh |
 
 SCDT-NS loses 1.6 points at about half the size. LOT-NS at 20 directions is both
 6x smaller and 2.5 points more accurate than the full model, which suggests the
-full subspaces are fitting noise. Caveat: the caps were compared on the test
-signers here; to use one as a result it has to be chosen on the validation
-signers first. Even at their smallest, the transport models are still much
-bigger than the transformer (0.4 MB).
+full subspaces are fitting noise. The cap saves 15-20% of the prediction energy
+but none of the training energy (the decomposition is computed either way).
+Caveat: the caps were compared on the test signers here; to use one as a result
+it has to be chosen on the validation signers first. Even at their smallest, the
+transport models are much bigger than the transformer (0.4 MB).
 
 ## Measuring energy is harder than it looks
 

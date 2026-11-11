@@ -307,3 +307,234 @@ train 5839 clips (11 signers) | val 1350 clips ['U12', 'U14', 'U3'] | test signe
   "n_samples": 9307
 }
 === done in 39s (exit 0): folds: lot_ns name=fold4 seeds=[0] split.test_signers=[U2,U13,U17]
+
+=== [1/21] 13:57:24 start: sizes: svm name=size split.train_fraction=0.1
+{
+  "run_id": "size-svm-23ab55dadcfa",
+  "accuracy_mean": 0.5769593956562795,
+  "accuracy_std": 0.004079786401263995,
+  "train_kwh_mean": 1.0065923217715892e-06,
+  "train_cpu_seconds_mean": 0.1466666666666677,
+  "n_samples": 9307
+}
+=== done in 34s (exit 0): sizes: svm name=size split.train_fraction=0.1
+
+=== [2/21] 13:57:58 start: sizes: svm name=size split.train_fraction=0.25
+{
+  "run_id": "size-svm-202d547e15ee",
+  "accuracy_mean": 0.6540761724897702,
+  "accuracy_std": 0.00795981656682516,
+  "train_kwh_mean": 2.917494466182577e-06,
+  "train_cpu_seconds_mean": 0.4500000000000008,
+  "n_samples": 9307
+}
+=== done in 44s (exit 0): sizes: svm name=size split.train_fraction=0.25
+
+=== [3/21] 13:58:42 start: sizes: svm name=size split.train_fraction=0.5
+{
+  "run_id": "size-svm-47ffcfc08935",
+  "accuracy_mean": 0.6904312244255587,
+  "accuracy_std": 0.009693965120827536,
+  "train_kwh_mean": 7.809028841726144e-06,
+  "train_cpu_seconds_mean": 1.2533333333333363,
+  "n_samples": 9307
+}
+=== done in 54s (exit 0): sizes: svm name=size split.train_fraction=0.5
+
+=== [4/21] 13:59:36 start: sizes: scdt_ns name=size split.train_fraction=0.1
+{
+  "run_id": "size-scdt_ns-2de8f2d742e5",
+  "accuracy_mean": 0.4373622914699402,
+  "accuracy_std": 0.017843166880453346,
+  "train_kwh_mean": 4.790074750332266e-06,
+  "train_cpu_seconds_mean": 0.9833333333333322,
+  "n_samples": 9307
+}
+=== done in 91s (exit 0): sizes: scdt_ns name=size split.train_fraction=0.1
+
+=== [5/21] 14:01:07 start: sizes: scdt_ns name=size split.train_fraction=0.25
+{
+  "run_id": "size-scdt_ns-e4cbe514e277",
+  "accuracy_mean": 0.5162102612527543,
+  "accuracy_std": 0.01430697913423169,
+  "train_kwh_mean": 1.4604279738235051e-05,
+  "train_cpu_seconds_mean": 3.1233333333333384,
+  "n_samples": 9307
+}
+=== done in 93s (exit 0): sizes: scdt_ns name=size split.train_fraction=0.25
+
+=== [6/21] 14:02:40 start: sizes: scdt_ns name=size split.train_fraction=0.5
+{
+  "run_id": "size-scdt_ns-913c6d598ab2",
+  "accuracy_mean": 0.597261567516525,
+  "accuracy_std": 0.01202499307201324,
+  "train_kwh_mean": 4.38552678606701e-05,
+  "train_cpu_seconds_mean": 9.46666666666667,
+  "n_samples": 9307
+}
+=== done in 105s (exit 0): sizes: scdt_ns name=size split.train_fraction=0.5
+
+=== [7/21] 14:04:25 start: sizes: lot_ns name=size split.train_fraction=0.1
+{
+  "run_id": "size-lot_ns-eccafb8fb160",
+  "accuracy_mean": 0.45546112684922885,
+  "accuracy_std": 0.010418110899235356,
+  "train_kwh_mean": 1.374623449152628e-05,
+  "train_cpu_seconds_mean": 3.7666666666666626,
+  "n_samples": 9307
+}
+=== done in 57s (exit 0): sizes: lot_ns name=size split.train_fraction=0.1
+
+=== [8/21] 14:05:22 start: sizes: lot_ns name=size split.train_fraction=0.25
+{
+  "run_id": "size-lot_ns-96e974a877ae",
+  "accuracy_mean": 0.5209316965690903,
+  "accuracy_std": 0.005988762225508491,
+  "train_kwh_mean": 3.682333281325113e-05,
+  "train_cpu_seconds_mean": 9.576666666666668,
+  "n_samples": 9307
+}
+=== done in 67s (exit 0): sizes: lot_ns name=size split.train_fraction=0.25
+
+=== [9/21] 14:06:28 start: sizes: lot_ns name=size split.train_fraction=0.5
+{
+  "run_id": "size-lot_ns-efc1ccc37fc0",
+  "accuracy_mean": 0.5568146049732453,
+  "accuracy_std": 0.004451411905486615,
+  "train_kwh_mean": 4.959930392924362e-05,
+  "train_cpu_seconds_mean": 12.616666666666667,
+  "n_samples": 9307
+}
+=== done in 75s (exit 0): sizes: lot_ns name=size split.train_fraction=0.5
+
+=== [10/21] 14:07:43 start: sizes: bilstm name=size split.train_fraction=0.1
+{
+  "run_id": "size-bilstm-f217926ecc25",
+  "accuracy_mean": 0.45719231979855207,
+  "accuracy_std": 0.0036436376779320724,
+  "train_kwh_mean": 0.00019650824136765218,
+  "train_cpu_seconds_mean": 51.576666666666675,
+  "n_samples": 9307
+}
+=== done in 109s (exit 0): sizes: bilstm name=size split.train_fraction=0.1
+
+=== [11/21] 14:09:31 start: sizes: bilstm name=size split.train_fraction=0.25
+{
+  "run_id": "size-bilstm-ede7ca01b551",
+  "accuracy_mean": 0.5805791627321372,
+  "accuracy_std": 0.01684052137160269,
+  "train_kwh_mean": 0.00047639142627454566,
+  "train_cpu_seconds_mean": 128.77999999999997,
+  "n_samples": 9307
+}
+=== done in 224s (exit 0): sizes: bilstm name=size split.train_fraction=0.25
+
+=== [12/21] 14:13:16 start: sizes: bilstm name=size split.train_fraction=0.5
+{
+  "run_id": "size-bilstm-681393739309",
+  "accuracy_mean": 0.643216871262197,
+  "accuracy_std": 0.003233024643401693,
+  "train_kwh_mean": 0.0009480388018141252,
+  "train_cpu_seconds_mean": 255.66000000000005,
+  "n_samples": 9307
+}
+=== done in 414s (exit 0): sizes: bilstm name=size split.train_fraction=0.5
+
+=== [13/21] 14:20:09 start: sizes: transformer name=size split.train_fraction=0.1
+{
+  "run_id": "size-transformer-7910b9b20352",
+  "accuracy_mean": 0.6564368901479383,
+  "accuracy_std": 0.010032972899281867,
+  "train_kwh_mean": 0.00015262431513172204,
+  "train_cpu_seconds_mean": 40.74,
+  "n_samples": 9307
+}
+=== done in 91s (exit 0): sizes: transformer name=size split.train_fraction=0.1
+
+=== [14/21] 14:21:41 start: sizes: transformer name=size split.train_fraction=0.25
+{
+  "run_id": "size-transformer-7eb01334b075",
+  "accuracy_mean": 0.7661315706641486,
+  "accuracy_std": 0.01347793142335952,
+  "train_kwh_mean": 0.00037858279436118954,
+  "train_cpu_seconds_mean": 103.01,
+  "n_samples": 9307
+}
+=== done in 185s (exit 0): sizes: transformer name=size split.train_fraction=0.25
+
+=== [15/21] 14:24:45 start: sizes: transformer name=size split.train_fraction=0.5
+{
+  "run_id": "size-transformer-612b75fb1d52",
+  "accuracy_mean": 0.807050676739062,
+  "accuracy_std": 0.004599193955367474,
+  "train_kwh_mean": 0.0007569272028714642,
+  "train_cpu_seconds_mean": 204.41999999999996,
+  "n_samples": 9307
+}
+=== done in 336s (exit 0): sizes: transformer name=size split.train_fraction=0.5
+
+=== [16/21] 14:30:22 start: compress: scdt_ns name=compress model_params.max_dim=5
+{
+  "run_id": "compress-scdt_ns-5a0157e6736c",
+  "accuracy_mean": 0.4475920679886685,
+  "accuracy_std": 5.551115123125783e-17,
+  "train_kwh_mean": 0.00016535494479494664,
+  "train_cpu_seconds_mean": 38.663333333333334,
+  "n_samples": 9307
+}
+=== done in 144s (exit 0): compress: scdt_ns name=compress model_params.max_dim=5
+
+=== [17/21] 14:32:45 start: compress: scdt_ns name=compress model_params.max_dim=10
+{
+  "run_id": "compress-scdt_ns-f5343fa3b336",
+  "accuracy_mean": 0.5207743153918791,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.0001547290651425672,
+  "train_cpu_seconds_mean": 36.09666666666667,
+  "n_samples": 9307
+}
+=== done in 141s (exit 0): compress: scdt_ns name=compress model_params.max_dim=10
+
+=== [18/21] 14:35:07 start: compress: scdt_ns name=compress model_params.max_dim=20
+{
+  "run_id": "compress-scdt_ns-1cacab3cde1d",
+  "accuracy_mean": 0.6340887629839471,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 0.00015080752095751628,
+  "train_cpu_seconds_mean": 35.29666666666666,
+  "n_samples": 9307
+}
+=== done in 136s (exit 0): compress: scdt_ns name=compress model_params.max_dim=20
+
+=== [19/21] 14:37:23 start: compress: lot_ns name=compress model_params.max_dim=5
+{
+  "run_id": "compress-lot_ns-c448cf39c288",
+  "accuracy_mean": 0.4795404469625433,
+  "accuracy_std": 0.0008024896936721238,
+  "train_kwh_mean": 7.652852238521509e-05,
+  "train_cpu_seconds_mean": 19.003333333333334,
+  "n_samples": 9307
+}
+=== done in 82s (exit 0): compress: lot_ns name=compress model_params.max_dim=5
+
+=== [20/21] 14:38:45 start: compress: lot_ns name=compress model_params.max_dim=10
+{
+  "run_id": "compress-lot_ns-813b12eaa955",
+  "accuracy_mean": 0.5564998426188228,
+  "accuracy_std": 0.004820079581716561,
+  "train_kwh_mean": 7.620035718492158e-05,
+  "train_cpu_seconds_mean": 19.079999999999995,
+  "n_samples": 9307
+}
+=== done in 82s (exit 0): compress: lot_ns name=compress model_params.max_dim=10
+
+=== [21/21] 14:40:07 start: compress: lot_ns name=compress model_params.max_dim=20
+{
+  "run_id": "compress-lot_ns-2af3e78cf3fb",
+  "accuracy_mean": 0.6010387157695939,
+  "accuracy_std": 0.002698525055001921,
+  "train_kwh_mean": 7.521947105046975e-05,
+  "train_cpu_seconds_mean": 18.8,
+  "n_samples": 9307
+}
+=== done in 82s (exit 0): compress: lot_ns name=compress model_params.max_dim=20

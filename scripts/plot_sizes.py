@@ -83,6 +83,32 @@ def main(argv=None):
         plt.close(fig)
         print(f"wrote {p}\n")
 
+        if all(p[3]["energy_method"] == "rapl" for m in models for p in curve[m]):
+            fig, ax = plt.subplots(figsize=(7.6, 4.6), dpi=200)
+            print(f"{'model':<12}" + "".join(f"{f:>9.0%}" for f in (0.1, 0.25, 0.5, 1.0)) + "   (train Wh, RAPL package)")
+            for m in models:
+                pts = sorted(curve[m])
+                x = [p[3]["train_kwh"] * 1000 for p in pts]
+                y = [p[1] * 100 for p in pts]
+                ax.plot(x, y, color=COLOURS[m], marker=MARKERS[m], ms=6, lw=2, mec="white", mew=1, label=NAMES[m])
+                for p, xi, yi in zip(pts, x, y):
+                    ax.annotate(f"{p[0]:.0%}", (xi, yi), xytext=(0, -12), textcoords="offset points",
+                                ha="center", fontsize=7, color=MUTED)
+                print(f"{NAMES[m]:<12}" + "".join(f"{xi:>9.4f}" for xi in x))
+            ax.set_xscale("log")
+            ax.xaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g}"))
+            ax.set_xlabel("Measured energy to train once (Wh, log scale; CPU package, net of idle)", fontsize=9, color=MUTED)
+            ax.set_ylabel("Accuracy on unseen signers (%)", fontsize=9, color=MUTED)
+            style(ax)
+            ax.legend(loc="lower right", frameon=False, fontsize=8.5)
+            ax.set_title(f"Accuracy against training energy, at 10, 25, 50 and 100% of the training clips\n"
+                         f"Labels give the share of data; mean of 3 seeds; {machine}", loc="left", fontsize=10.5, color=INK)
+            fig.tight_layout()
+            p = out / f"accuracy_vs_train_energy_sizes_{machine}.png"
+            fig.savefig(p, bbox_inches="tight", facecolor="white")
+            plt.close(fig)
+            print(f"wrote {p}\n")
+
     comp = {}
     for r in rows:
         if r["model"] in ("scdt_ns", "lot_ns") and r["train_fraction"] == 1 and r["name"] in ("compress", "final"):
