@@ -12,7 +12,11 @@ printed, so the configs and the tuning record cannot silently disagree. Writes r
 including the energy every setting used, so the tuning cost can be reported.
 Uses 2 threads (like the experiment configs); writes to results/<machine>/.
 
-Usage: python scripts/tune.py MODEL [MODEL ...] [--threads N]
+Usage: python scripts/tune.py MODEL [MODEL ...] [--threads N] [--caps]
+
+--caps (scdt_ns, lot_ns only): keep the model's tuned settings from configs/ and
+choose the cap on directions per class subspace (max_dim) the same way, smallest
+cap first, "full" last. Writes results/<machine>/tuning_cap_<model>.json.
 """
 import json
 import sys
@@ -40,9 +44,10 @@ GRIDS = {
     "scdt_ns": {"energy": [0.9, 0.95, 0.99], "include_mass": [False, True]},
     "lot_ns": {"time_weight": [0.5, 1.0, 2.0, 4.0]},
 }
+CAPS = [5, 10, 15, 20, 30, None]           # None = no cap (the model as published)
 
 
-def main(models, threads=2):
+def main(models, threads=2, caps=False):
     hardware.limit_threads(threads)
     machine = hardware.machine_info(threads)
     meter = make_meter(ExperimentConfig(), machine)
@@ -63,10 +68,11 @@ def main(models, threads=2):
           f"test signers {TEST_SIGNERS} untouched")
 
     for name in models:
-        grid = GRIDS[name]
+        fixed = load_config(f"configs/clips_{name}.yaml").model_params if caps else {}
+        grid = {"max_dim": CAPS} if caps else GRIDS[name]
         rows = []
         for values in product(*grid.values()):
-            params = dict(zip(grid, values))
+            params = {**fixed, **dict(zip(grid, values))}
             m = build(name, seed=0, **params)
             with meter.measure():
                 m.fit(x[tr], y[tr], groups=signer[tr])
@@ -81,9 +87,11 @@ def main(models, threads=2):
                "tuning_kwh_total": float(sum(r["train_kwh"] for r in rows)),
                "tuning_cpu_seconds_total": float(sum(r["train_cpu_seconds"] for r in rows)),
                "threads": threads, "machine": machine, "created_unix": int(time.time())}
-        (out_dir / f"tuning_{name}.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
+        (out_dir / f"tuning_{'cap_' if caps else ''}{name}.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
         print(f"=> {name}: chosen {best['params']} (val {best['val_acc']:.3f}); "
               f"tuning energy {out['tuning_kwh_total'] * 1000:.2f} Wh", flush=True)
+        if caps:
+            continue
         cfg_params = load_config(f"configs/clips_{name}.yaml").model_params
         diff = {k: (v, cfg_params.get(k)) for k, v in best["params"].items() if cfg_params.get(k) != v}
         print("   config check: " + (f"matches configs/clips_{name}.yaml" if not diff
@@ -92,11 +100,13 @@ def main(models, threads=2):
 
 if __name__ == "__main__":
     args, threads = sys.argv[1:], 2
+    caps = "--caps" in args
+    args = [a for a in args if a != "--caps"]
     if "--threads" in args:
         i = args.index("--threads")
         threads = int(args[i + 1])
         args = args[:i] + args[i + 2:]
-    if not args or any(m not in GRIDS for m in args):
+    if not args or any(m not in GRIDS for m in args) or (caps and set(args) - {"scdt_ns", "lot_ns"}):
         print(__doc__, "\nmodels:", ", ".join(GRIDS))
         sys.exit(2)
-    main(args, threads)
+    main(args, threads, caps)
