@@ -11,6 +11,10 @@ Suites:
   final       5 models x 3 seeds on the fixed unseen signers U2, U4, U13, U17
   recordings  5 models x 3 seeds with whole recordings held out
   folds       5-fold signer rotation for SVM, SCDT-NS and LOT-NS (every signer tested once)
+  sizes       data efficiency: every model trained on 10%, 25% and 50% of the training clips
+              (per class, a different random subset per seed), same unseen test signers
+  compress    transport models with their class subspaces capped at 5, 10 and 20 directions
+              (size vs accuracy curve; not used to choose the final settings)
 
 Safe to stop and restart: a job whose record already exists in results/<machine>/
 is skipped, so after an interruption just run the same command again.
@@ -33,6 +37,8 @@ from greensign.runner import record_path  # noqa: E402
 
 MODELS = ["svm", "scdt_ns", "lot_ns", "bilstm", "transformer"]
 FOLD_MODELS = ["svm", "scdt_ns", "lot_ns"]
+FRACTIONS = [0.1, 0.25, 0.5]
+MAX_DIMS = [5, 10, 20]
 FOLDS = ["[U4,U6,U11,U16]", "[U1,U10,U15,U18]", "[U7,U8,U12,U14]", "[U3,U5,U9]", "[U2,U13,U17]"]
 
 
@@ -44,6 +50,12 @@ def jobs_for(suite: str, models: list[str]) -> list[tuple[str, list[str]]]:
     if suite == "folds":
         return [(f"configs/clips_{m}.yaml", [f"name=fold{k}", "seeds=[0]", f"split.test_signers={f}"])
                 for m in models if m in FOLD_MODELS for k, f in enumerate(FOLDS)]
+    if suite == "sizes":
+        return [(f"configs/clips_{m}.yaml", ["name=size", f"split.train_fraction={f}"])
+                for m in models for f in FRACTIONS]
+    if suite == "compress":
+        return [(f"configs/clips_{m}.yaml", ["name=compress", f"model_params.max_dim={d}"])
+                for m in models if m in ("scdt_ns", "lot_ns") for d in MAX_DIMS]
     raise ValueError(suite)
 
 
@@ -77,7 +89,7 @@ def main():
     if a.with_tuning and "tune" not in suites:
         suites.insert(0, "tune")
     models = [m for m in a.models.split(",") if m]
-    bad = [m for m in models if m not in MODELS] + [s for s in suites if s not in {"tune", "final", "recordings", "folds"}]
+    bad = [m for m in models if m not in MODELS] + [s for s in suites if s not in {"tune", "final", "recordings", "folds", "sizes", "compress"}]
     if bad:
         ap.error(f"unknown: {bad}")
     if not (ROOT / "data/bdslw60_clips_pose_hands.npz").exists():

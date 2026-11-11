@@ -25,7 +25,8 @@ TOLERANCE = {"svm": 0.001, "scdt_ns": 0.001, "lot_ns": 0.001, "bilstm": 0.015, "
 
 def rows_by_key(rows):
     rows = rows + summarize.fold_rows(rows)
-    return {(r["machine"], r["model"], r["protocol"]): r for r in rows if not r["name"].startswith("fold")}
+    return {(r["machine"], r["model"], r["protocol"]): r for r in rows
+            if r["name"] in ("final", "signers_cv") or r["protocol"] == "signers_cv"}
 
 
 def main(argv=None):

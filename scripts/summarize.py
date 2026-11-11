@@ -56,17 +56,18 @@ def load(results_dir: Path) -> list[dict]:
             continue                                   # tuning files, synthetic smoke runs
         c = r["config"]
         key = (machine_of(p, r, results_dir), c["name"], c["model"], c["split"]["protocol"],
-               c["split"].get("train_fraction", 1.0))
+               c["split"].get("train_fraction", 1.0), json.dumps(c.get("model_params") or {}, sort_keys=True))
         if key not in newest or r["created_unix"] > newest[key]["created_unix"]:
             newest[key] = r
     rows = []
-    for (machine, name, model, proto, frac), r in sorted(newest.items()):
+    for (machine, name, model, proto, frac, mp), r in sorted(newest.items()):
         seeds = r["seeds"]
         tr = [best_energy(s["train_energy"]) for s in seeds]
         inf = [best_energy(s["inference"]) for s in seeds]
         cpu = [s["train_energy"].get("cpu_seconds") for s in seeds]
         rows.append({
             "machine": machine, "name": name, "model": model, "protocol": proto, "train_fraction": frac,
+            "model_params": json.loads(mp),
             "seeds": len(seeds), "accuracy": r["summary"]["accuracy_mean"], "accuracy_std": r["summary"]["accuracy_std"],
             "macro_f1": float(np.mean([s["macro_f1"] for s in seeds])),
             "train_kwh": float(np.mean([t[0] for t in tr])), "energy_method": tr[0][1],
@@ -111,6 +112,8 @@ def machine_table(rows: list[dict]) -> str:
     order = {p: i for i, p in enumerate(PROTOCOLS)}
     for r in sorted(rows, key=lambda r: (order.get(r["protocol"], 9), -r["accuracy"])):
         frac = "" if r["train_fraction"] == 1 else f" ({r['train_fraction']:.0%} data)"
+        if r.get("model_params", {}).get("max_dim"):
+            frac += f" (max {r['model_params']['max_dim']} dims)"
         out.append(f"| {LABELS.get(r['model'], r['model'])} | {PROTOCOLS.get(r['protocol'], r['protocol'])}{frac} | "
                    f"{r['accuracy']:.1%} ± {r['accuracy_std']:.1%} | {r['macro_f1']:.3f} | "
                    f"{r['train_kwh'] * 1000:.3f} | {r['energy_method']} | {fmt(r['train_cpu_seconds'], '.1f')} | "

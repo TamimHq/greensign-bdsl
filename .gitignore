@@ -1,6 +1,6 @@
 # BdSLW60 is CC BY-NC-ND 4.0: never commit the videos, extracted landmarks or anything
 # else derived clip-by-clip from them (see DATA.md).
-/data/
+/data
 *.npz
 *.mp4
 reports/quality.json
