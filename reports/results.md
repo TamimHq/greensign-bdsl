@@ -91,6 +91,7 @@ CPU: Intel(R) Xeon(R) Processor @ 2.10GHz; threads: 2.
 | Transformer | unseen signers | 84.2% ± 0.1% | 0.835 | 1.460 | codecarbon | 580.0 | 294.8 | 0.469 | 0.100 | 0.36 |
 | SVM | unseen signers | 71.2% ± 0.0% | 0.703 | 0.020 | codecarbon | 5.2 | 5.3 | 14.189 | 3.662 | 37.15 |
 | Bi-LSTM | unseen signers | 66.9% ± 1.0% | 0.658 | 1.614 | codecarbon | 641.5 | 325.8 | 0.915 | 0.190 | 1.03 |
+| SCDT-NS | unseen signers (max 30 dims) | 65.7% ± 0.0% | 0.649 | 0.097 | codecarbon | 33.8 | 21.3 | 18.114 | 3.923 | 103.68 |
 | SCDT-NS | unseen signers | 65.0% ± 0.0% | 0.640 | 0.121 | codecarbon | 43.8 | 26.2 | 25.383 | 5.367 | 120.96 |
 | LOT-NS | unseen signers | 57.6% ± 0.2% | 0.558 | 0.096 | codecarbon | 36.6 | 20.0 | 14.009 | 2.885 | 206.34 |
 | SVM | unseen signers, 5-fold rotation | 73.2% ± 8.5% | 0.727 | 0.022 | codecarbon | 5.7 | 5.7 | 14.744 | 3.797 | 39.00 |

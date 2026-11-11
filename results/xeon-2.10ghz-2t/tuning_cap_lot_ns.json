@@ -1,0 +1,179 @@
+{
+  "model": "lot_ns",
+  "test_signers": [
+    "U13",
+    "U17",
+    "U2",
+    "U4"
+  ],
+  "val_signers": [
+    "U12",
+    "U14",
+    "U3"
+  ],
+  "n_train": 5839,
+  "n_val": 1350,
+  "grid": {
+    "max_dim": [
+      5,
+      10,
+      15,
+      20,
+      30,
+      null
+    ]
+  },
+  "rows": [
+    {
+      "params": {
+        "time_weight": 2.0,
+        "max_dim": 5
+      },
+      "val_acc": 0.4066666666666667,
+      "train_seconds": 10.187102830000015,
+      "train_kwh": 4.853539525919426e-05,
+      "train_kg_co2e": 3.355790617155476e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 18.319999999999993,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null,
+      "train_psys_kwh_gross": null,
+      "train_psys_kwh_net": null,
+      "train_psys_idle_watts": null
+    },
+    {
+      "params": {
+        "time_weight": 2.0,
+        "max_dim": 10
+      },
+      "val_acc": 0.4651851851851852,
+      "train_seconds": 10.061838762000036,
+      "train_kwh": 4.820814159857301e-05,
+      "train_kg_co2e": 3.3331639390810964e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 18.42999999999998,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null,
+      "train_psys_kwh_gross": null,
+      "train_psys_kwh_net": null,
+      "train_psys_idle_watts": null
+    },
+    {
+      "params": {
+        "time_weight": 2.0,
+        "max_dim": 15
+      },
+      "val_acc": 0.49333333333333335,
+      "train_seconds": 10.294473638,
+      "train_kwh": 4.939256747904518e-05,
+      "train_kg_co2e": 3.4150564473254105e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 18.799999999999983,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null,
+      "train_psys_kwh_gross": null,
+      "train_psys_kwh_net": null,
+      "train_psys_idle_watts": null
+    },
+    {
+      "params": {
+        "time_weight": 2.0,
+        "max_dim": 20
+      },
+      "val_acc": 0.5074074074074074,
+      "train_seconds": 10.159924870999987,
+      "train_kwh": 4.8830065202786446e-05,
+      "train_kg_co2e": 3.376164421192378e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 18.660000000000025,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null,
+      "train_psys_kwh_gross": null,
+      "train_psys_kwh_net": null,
+      "train_psys_idle_watts": null
+    },
+    {
+      "params": {
+        "time_weight": 2.0,
+        "max_dim": 30
+      },
+      "val_acc": 0.5192592592592593,
+      "train_seconds": 10.02306157999999,
+      "train_kwh": 4.8234558740038265e-05,
+      "train_kg_co2e": 3.3349904493008596e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 18.410000000000025,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null,
+      "train_psys_kwh_gross": null,
+      "train_psys_kwh_net": null,
+      "train_psys_idle_watts": null
+    },
+    {
+      "params": {
+        "time_weight": 2.0,
+        "max_dim": null
+      },
+      "val_acc": 0.5385185185185185,
+      "train_seconds": 10.482598833999987,
+      "train_kwh": 5.010798954636351e-05,
+      "train_kg_co2e": 3.4645215160240744e-05,
+      "train_method": "codecarbon",
+      "train_country": "BGD",
+      "train_cpu_seconds": 18.970000000000027,
+      "train_kwh_cpu_time": null,
+      "train_rapl_kwh_gross": null,
+      "train_rapl_kwh_net": null,
+      "train_idle_watts": null,
+      "train_psys_kwh_gross": null,
+      "train_psys_kwh_net": null,
+      "train_psys_idle_watts": null
+    }
+  ],
+  "chosen": {
+    "time_weight": 2.0,
+    "max_dim": null
+  },
+  "chosen_val_acc": 0.5385185185185185,
+  "tuning_kwh_total": 0.00029330871782600067,
+  "tuning_cpu_seconds_total": 111.59000000000003,
+  "threads": 2,
+  "machine": {
+    "label": "xeon-2.10ghz-2t",
+    "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+    "physical_cores": 2,
+    "logical_cpus": 2,
+    "usable_cpus": 2,
+    "threads_limit": 2,
+    "ram_gb": 8.4,
+    "os": "Linux-6.18.44-fc-v378-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "virtualised": true,
+    "rapl": "absent",
+    "rapl_domains": [],
+    "psys_domains": [],
+    "powercap_zones": [],
+    "codecarbon_assumed_tdp_w": 8,
+    "known_chip": null,
+    "watts_per_thread": null,
+    "watts_per_thread_source": null,
+    "idle_watts": null,
+    "psys_idle_watts": null
+  },
+  "created_unix": 1794409303
+}

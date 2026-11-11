@@ -1,0 +1,9 @@
+{
+  "run_id": "capval-scdt_ns-4d3329a9fc76",
+  "accuracy_mean": 0.6567516525023607,
+  "accuracy_std": 0.0,
+  "train_kwh_mean": 9.659174658611534e-05,
+  "energy_method": "codecarbon",
+  "train_cpu_seconds_mean": 33.79,
+  "n_samples": 9307
+}

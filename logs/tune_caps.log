@@ -1,0 +1,16 @@
+machine xeon-2.10ghz-2t (Intel(R) Xeon(R) Processor @ 2.10GHz), threads 2, RAPL absent
+train 5839 clips (11 signers) | val 1350 clips ['U12', 'U14', 'U3'] | test signers ['U13', 'U17', 'U2', 'U4'] untouched
+  scdt_ns {'energy': 0.9, 'include_mass': True, 'max_dim': 5}: val 0.361, 18s, 0.079 Wh
+  scdt_ns {'energy': 0.9, 'include_mass': True, 'max_dim': 10}: val 0.436, 15s, 0.069 Wh
+  scdt_ns {'energy': 0.9, 'include_mass': True, 'max_dim': 15}: val 0.495, 15s, 0.070 Wh
+  scdt_ns {'energy': 0.9, 'include_mass': True, 'max_dim': 20}: val 0.522, 16s, 0.071 Wh
+  scdt_ns {'energy': 0.9, 'include_mass': True, 'max_dim': 30}: val 0.541, 15s, 0.068 Wh
+  scdt_ns {'energy': 0.9, 'include_mass': True, 'max_dim': None}: val 0.541, 15s, 0.068 Wh
+=> scdt_ns: chosen {'energy': 0.9, 'include_mass': True, 'max_dim': 30} (val 0.541); tuning energy 0.43 Wh
+  lot_ns {'time_weight': 2.0, 'max_dim': 5}: val 0.407, 10s, 0.049 Wh
+  lot_ns {'time_weight': 2.0, 'max_dim': 10}: val 0.465, 10s, 0.048 Wh
+  lot_ns {'time_weight': 2.0, 'max_dim': 15}: val 0.493, 10s, 0.049 Wh
+  lot_ns {'time_weight': 2.0, 'max_dim': 20}: val 0.507, 10s, 0.049 Wh
+  lot_ns {'time_weight': 2.0, 'max_dim': 30}: val 0.519, 10s, 0.048 Wh
+  lot_ns {'time_weight': 2.0, 'max_dim': None}: val 0.539, 10s, 0.050 Wh
+=> lot_ns: chosen {'time_weight': 2.0, 'max_dim': None} (val 0.539); tuning energy 0.29 Wh

@@ -93,8 +93,20 @@ SCDT-NS loses 1.6 points at about half the size. LOT-NS at 20 directions is both
 6x smaller and 2.5 points more accurate than the full model, which suggests the
 full subspaces are fitting noise. The cap saves 15-20% of the prediction energy
 but none of the training energy (the decomposition is computed either way).
-Caveat: the caps were compared on the test signers here; to use one as a result
-it has to be chosen on the validation signers first. Even at their smallest, the
+Choosing the cap properly (on the three validation signers, `scripts/tune.py
+--caps`, same rule as the other tuning: the smallest cap within 0.5 points of the
+best) changes the story:
+
+| Model | Validation picks | Test accuracy | Size |
+| --- | --- | --- | --- |
+| SCDT-NS | 30 directions | 65.7% (full: 65.0%) | 104 MB (full: 121 MB) |
+| LOT-NS | no cap | 57.6% | 206 MB |
+
+So the LOT-NS gain at 20 directions does not survive a clean choice: on validation
+signers the full model is best, and the 20-direction result on the test signers
+should be read as luck in that one comparison. SCDT-NS gets a small, honest
+reduction in size. (Tuning ran on the cloud VM; accuracy does not depend on the
+machine for these models.) Even at their smallest, the
 transport models are much bigger than the transformer (0.4 MB).
 
 ## Measuring energy is harder than it looks
