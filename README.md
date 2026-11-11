@@ -89,9 +89,9 @@ main open question.
 | LOT-NS | 20 | 35 MB | 60.1% | 7.3 mWh |
 | LOT-NS | 10 | 17 MB | 55.6% | 7.0 mWh |
 
-SCDT-NS loses 1.6 points at about half the size. LOT-NS at 20 directions is both
-6x smaller and 2.5 points more accurate than the full model, which suggests the
-full subspaces are fitting noise. The cap saves 15-20% of the prediction energy
+SCDT-NS loses 1.6 points at about half the size. LOT-NS at 20 directions looks
+both 6x smaller and 2.5 points more accurate than the full model on the test
+signers, but see below. The cap saves 15-20% of the prediction energy
 but none of the training energy (the decomposition is computed either way).
 Choosing the cap properly (on the three validation signers, `scripts/tune.py
 --caps`, same rule as the other tuning: the smallest cap within 0.5 points of the
