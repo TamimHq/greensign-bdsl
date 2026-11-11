@@ -81,12 +81,45 @@ CPU: Intel(R) Xeon(R) Processor @ 2.10GHz; threads: 2.
 | SCDT-NS | held-out recordings | 58.4% ± 1.5% | 0.546 | 0.136 | codecarbon | 48.9 | 29.5 | 24.698 | 5.225 | 152.06 |
 | LOT-NS | held-out recordings | 50.2% ± 3.0% | 0.480 | 0.120 | codecarbon | 44.6 | 25.6 | 14.906 | 3.061 | 214.62 |
 
+## xeon-2.30ghz-2t
+
+CPU: Intel(R) Xeon(R) Processor @ 2.30GHz; threads: 2.
+
+| Model | Protocol | Accuracy | Macro-F1 | Train energy (Wh) | Method | Train CPU-s | Train wall-s | Inference (mWh / 1k) | ms / clip | Size (MB) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Transformer | unseen signers | 84.2% ± 0.1% | 0.835 | 0.930 | codecarbon | 370.9 | 186.7 | 0.303 | 0.064 | 0.36 |
+| Transformer | unseen signers (50% data) | 80.7% ± 0.5% | 0.799 | 0.463 | codecarbon | 184.7 | 93.1 | 0.327 | 0.069 | 0.36 |
+| Transformer | unseen signers (25% data) | 76.6% ± 1.3% | 0.758 | 0.222 | codecarbon | 88.6 | 44.7 | 0.317 | 0.067 | 0.36 |
+| SVM | unseen signers | 71.2% ± 0.0% | 0.703 | 0.012 | codecarbon | 3.1 | 3.1 | 7.886 | 2.029 | 37.15 |
+| SVM | unseen signers (50% data) | 69.0% ± 1.0% | 0.681 | 0.005 | codecarbon | 1.4 | 1.4 | 5.227 | 1.345 | 22.78 |
+| Bi-LSTM | unseen signers | 66.9% ± 1.0% | 0.658 | 1.100 | codecarbon | 438.7 | 220.9 | 0.754 | 0.155 | 1.03 |
+| Transformer | unseen signers (10% data) | 65.6% ± 1.0% | 0.644 | 0.088 | codecarbon | 35.2 | 17.8 | 0.300 | 0.063 | 0.36 |
+| SVM | unseen signers (25% data) | 65.4% ± 0.8% | 0.644 | 0.002 | codecarbon | 0.5 | 0.5 | 3.119 | 0.807 | 12.86 |
+| SCDT-NS | unseen signers | 65.0% ± 0.0% | 0.640 | 0.099 | codecarbon | 36.4 | 21.1 | 19.372 | 4.051 | 120.96 |
+| Bi-LSTM | unseen signers (50% data) | 64.3% ± 0.3% | 0.632 | 0.513 | codecarbon | 204.6 | 103.1 | 0.653 | 0.134 | 1.03 |
+| SCDT-NS | unseen signers (max 20 dims) | 63.4% ± 0.0% | 0.634 | 0.082 | codecarbon | 29.9 | 17.7 | 17.572 | 3.672 | 69.12 |
+| LOT-NS | unseen signers (max 20 dims) | 60.1% ± 0.3% | 0.597 | 0.069 | codecarbon | 26.7 | 14.3 | 6.944 | 1.424 | 34.77 |
+| SCDT-NS | unseen signers (50% data) | 59.7% ± 1.2% | 0.587 | 0.042 | codecarbon | 15.4 | 9.0 | 19.557 | 4.078 | 69.12 |
+| Bi-LSTM | unseen signers (25% data) | 58.3% ± 2.1% | 0.572 | 0.259 | codecarbon | 103.1 | 52.0 | 0.663 | 0.137 | 1.03 |
+| SVM | unseen signers (10% data) | 57.7% ± 0.4% | 0.568 | 0.001 | codecarbon | 0.2 | 0.2 | 1.459 | 0.376 | 5.48 |
+| LOT-NS | unseen signers | 57.6% ± 0.2% | 0.558 | 0.068 | codecarbon | 26.4 | 14.1 | 10.117 | 2.061 | 206.34 |
+| LOT-NS | unseen signers (50% data) | 55.7% ± 0.4% | 0.543 | 0.040 | codecarbon | 15.6 | 8.3 | 7.365 | 1.505 | 103.71 |
+| LOT-NS | unseen signers (max 10 dims) | 55.6% ± 0.5% | 0.549 | 0.060 | codecarbon | 23.3 | 12.4 | 5.877 | 1.206 | 17.41 |
+| LOT-NS | unseen signers (25% data) | 52.1% ± 0.6% | 0.505 | 0.029 | codecarbon | 11.3 | 6.0 | 7.118 | 1.460 | 52.04 |
+| SCDT-NS | unseen signers (max 10 dims) | 52.1% ± 0.0% | 0.516 | 0.091 | codecarbon | 33.4 | 19.4 | 14.365 | 3.021 | 34.56 |
+| SCDT-NS | unseen signers (25% data) | 51.6% ± 1.4% | 0.504 | 0.013 | codecarbon | 4.7 | 3.0 | 20.519 | 4.279 | 38.02 |
+| LOT-NS | unseen signers (max 5 dims) | 48.0% ± 0.1% | 0.463 | 0.073 | codecarbon | 28.1 | 15.0 | 7.085 | 1.453 | 8.74 |
+| Bi-LSTM | unseen signers (10% data) | 45.7% ± 0.4% | 0.442 | 0.127 | codecarbon | 46.4 | 27.4 | 0.703 | 0.144 | 1.03 |
+| LOT-NS | unseen signers (10% data) | 45.5% ± 1.0% | 0.434 | 0.011 | codecarbon | 4.1 | 2.2 | 6.522 | 1.337 | 20.86 |
+| SCDT-NS | unseen signers (max 5 dims) | 44.8% ± 0.0% | 0.427 | 0.094 | codecarbon | 34.8 | 19.9 | 12.845 | 2.704 | 17.28 |
+| SCDT-NS | unseen signers (10% data) | 43.7% ± 1.8% | 0.420 | 0.004 | codecarbon | 1.3 | 0.9 | 20.985 | 4.367 | 24.19 |
+
 ## Across machines (unseen signers)
 
-| Model | epyc-7b12-8t: acc / CPU-s / Wh | i3-1115g4-4t: acc / CPU-s / Wh | i3-1115g4-ubuntu: acc / CPU-s / Wh | xeon-2.10ghz-2t: acc / CPU-s / Wh |
-| --- | --- | --- | --- | --- |
-| SVM | 71.2% / 4 / 0.002 (cpu_time) | 71.2% / 3 / 0.003 (cpu_time) | 71.2% / 4 / 0.012 (rapl) | 71.2% / 5 / 0.020 (codecarbon) |
-| Bi-LSTM | 67.1% / 576 / 0.300 (cpu_time) | 68.0% / 604 / 0.630 (cpu_time) | 66.9% / 493 / 1.038 (rapl) | 66.9% / 642 / 1.614 (codecarbon) |
-| Transformer | 84.0% / 509 / 0.265 (cpu_time) | 83.9% / 570 / 0.594 (cpu_time) | 84.2% / 406 / 0.833 (rapl) | 84.2% / 580 / 1.460 (codecarbon) |
-| SCDT-NS | 65.0% / 45 / 0.023 (cpu_time) | 65.0% / 41 / 0.043 (cpu_time) | 65.0% / 38 / 0.094 (rapl) | 65.0% / 44 / 0.121 (codecarbon) |
-| LOT-NS | 57.6% / 30 / 0.016 (cpu_time) | 57.6% / 19 / 0.020 (cpu_time) | 57.6% / 19 / 0.042 (rapl) | 57.6% / 37 / 0.096 (codecarbon) |
+| Model | epyc-7b12-8t: acc / CPU-s / Wh | i3-1115g4-4t: acc / CPU-s / Wh | i3-1115g4-ubuntu: acc / CPU-s / Wh | xeon-2.10ghz-2t: acc / CPU-s / Wh | xeon-2.30ghz-2t: acc / CPU-s / Wh |
+| --- | --- | --- | --- | --- | --- |
+| SVM | 71.2% / 4 / 0.002 (cpu_time) | 71.2% / 3 / 0.003 (cpu_time) | 71.2% / 4 / 0.012 (rapl) | 71.2% / 5 / 0.020 (codecarbon) | 71.2% / 3 / 0.012 (codecarbon) |
+| Bi-LSTM | 67.1% / 576 / 0.300 (cpu_time) | 68.0% / 604 / 0.630 (cpu_time) | 66.9% / 493 / 1.038 (rapl) | 66.9% / 642 / 1.614 (codecarbon) | 66.9% / 439 / 1.100 (codecarbon) |
+| Transformer | 84.0% / 509 / 0.265 (cpu_time) | 83.9% / 570 / 0.594 (cpu_time) | 84.2% / 406 / 0.833 (rapl) | 84.2% / 580 / 1.460 (codecarbon) | 84.2% / 371 / 0.930 (codecarbon) |
+| SCDT-NS | 65.0% / 45 / 0.023 (cpu_time) | 65.0% / 41 / 0.043 (cpu_time) | 65.0% / 38 / 0.094 (rapl) | 65.0% / 44 / 0.121 (codecarbon) | 65.0% / 36 / 0.099 (codecarbon) |
+| LOT-NS | 57.6% / 30 / 0.016 (cpu_time) | 57.6% / 19 / 0.020 (cpu_time) | 57.6% / 19 / 0.042 (rapl) | 57.6% / 37 / 0.096 (codecarbon) | 57.6% / 26 / 0.068 (codecarbon) |
