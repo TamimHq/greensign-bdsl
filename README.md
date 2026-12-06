@@ -3,6 +3,10 @@
 How much energy does it take to recognise a Bangla sign, and do we really need a
 neural network for it?
 
+[![Open the reproduce notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TamimHq/greensign-bdsl/blob/main/notebooks/reproduce.ipynb)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 This repo benchmarks five classifiers on BdSLW60 (60 Bangla Sign Language words,
 18 signers): two transport-based methods (SCDT-NS and LOT-NS, from the optimal
 transport / PyTransKit line of work), an SVM, a Bi-LSTM and a small transformer.
@@ -12,6 +16,23 @@ the model has never seen, and the energy used to train it and to run it, measure
 on a laptop CPU.
 
 No GPU anywhere. The point is to see what is possible on ordinary hardware.
+
+## In short
+
+![Accuracy vs measured training energy](reports/accuracy_vs_train_energy_sizes_i3-1115g4-ubuntu.png)
+
+- **The transport models are 10-25x cheaper to train than the neural models**, but a
+  plain SVM is cheaper still and more accurate at every amount of training data. The
+  best accuracy for a given energy budget comes from the SVM up to about 0.01 Wh and
+  from the transformer above it.
+- **The transformer is the most accurate (84.2% on unseen signers)** and also the
+  cheapest per prediction.
+- **Energy estimators are off by 2-3x.** CodeCarbon read 1.7-2x high and a CPU-time
+  estimate 2-3x low against the laptop's own energy counters, though both ranked the
+  models the same way.
+- **Accuracy reproduces across four machines** (Windows and Ubuntu laptop, Colab, a
+  cloud VM): exactly for the SVM and transport models, within about a point for the
+  neural ones.
 
 ## Main result
 
@@ -36,8 +57,8 @@ What I take from this so far:
   SCDT-NS is within 2 points of the Bi-LSTM at a tenth of its training energy.
 - The transformer is still the most accurate, and it is also the cheapest per
   prediction, so the trade-off depends on how often a model is retrained versus used.
-- Transport models are big on disk (one subspace per class). Shrinking them is the
-  obvious next step.
+- Transport models are big on disk (one subspace per class). Shrinking them helps
+  only a little; see below.
 
 All numbers: [`reports/results.md`](reports/results.md). Plots are in `reports/`.
 
@@ -205,6 +226,13 @@ tests/           unit and end-to-end tests, incl. equivalence with PyTransKit
   the CPU); the final runs use 60 epochs everywhere.
 - The CO2 figures use CodeCarbon's offline value for Bangladesh (~0.69 kg/kWh) and
   should be checked against a published national figure.
+
+## Status
+
+An independent project; I am not affiliated with the dataset authors or the
+PyTransKit authors. The open question is how transport-based methods would need to
+be applied to this kind of data to compete with the SVM. If you work on transport
+methods or sign language recognition and have ideas, please open an issue.
 
 ## License
 
