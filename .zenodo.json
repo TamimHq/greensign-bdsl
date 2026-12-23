@@ -1,0 +1,28 @@
+{
+  "title": "GreenSign: an energy and accuracy benchmark for Bangla Sign Language recognition on CPU",
+  "upload_type": "software",
+  "description": "<p>A reproducible benchmark of five classifiers for isolated Bangla Sign Language recognition on BdSLW60 (60 words, 18 signers): two transport-based methods (SCDT-NS and LOT-NS), an SVM, a Bi-LSTM and a small transformer, all on the same MediaPipe pose and hand landmarks. It reports accuracy on unseen signers and training and prediction energy measured with Intel RAPL on a laptop CPU, compares those measurements with CodeCarbon and CPU-time estimates, and includes data-size and model-compression experiments and runs on four machines.</p><p>The BdSLW60 dataset is not included; see DATA.md.</p>",
+  "creators": [
+    {
+      "name": "Haque, Md Tamim"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "green AI",
+    "energy efficiency",
+    "sign language recognition",
+    "Bangla Sign Language",
+    "BdSLW60",
+    "optimal transport",
+    "benchmark",
+    "RAPL"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s11042-025-20792-4",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

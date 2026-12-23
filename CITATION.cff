@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "GreenSign: an energy and accuracy benchmark for Bangla Sign Language recognition on CPU"
+type: software
+authors:
+  - family-names: Haque
+    given-names: Md Tamim
+repository-code: "https://github.com/TamimHq/greensign-bdsl"
+license: MIT
+version: 1.0.0
+keywords:
+  - green AI
+  - energy efficiency
+  - sign language recognition
+  - Bangla Sign Language
+  - optimal transport
