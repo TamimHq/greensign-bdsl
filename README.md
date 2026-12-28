@@ -248,5 +248,5 @@ Code: MIT, see [LICENSE](LICENSE). The BdSLW60 dataset (Rubaiyeat, Mahmud, Habib
 Hasan) is CC BY-NC-ND 4.0 and is not included; see [DATA.md](DATA.md).
 
 I used an AI assistant (Claude) while writing parts of the code, tests and docs, and
-the `xeon-2.10ghz-2t` runs were done in its cloud workspace. I reviewed the design
+the `xeon-2.10ghz-2t` and `xeon-2.30ghz-2t` runs were done in its cloud workspace. I reviewed the design
 decisions and checked the results.
