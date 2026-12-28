@@ -8,6 +8,8 @@ authors:
 repository-code: "https://github.com/TamimHq/greensign-bdsl"
 license: MIT
 version: 1.0.0
+doi: 10.5281/zenodo.25705314
+date-released: 2026-12-28
 keywords:
   - green AI
   - energy efficiency

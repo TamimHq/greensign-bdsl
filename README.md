@@ -6,6 +6,7 @@ neural network for it?
 [![Open the reproduce notebook in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TamimHq/greensign-bdsl/blob/main/notebooks/reproduce.ipynb)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25705314.svg)](https://doi.org/10.5281/zenodo.25705314)
 
 This repo benchmarks five classifiers on BdSLW60 (60 Bangla Sign Language words,
 18 signers): two transport-based methods (SCDT-NS and LOT-NS, from the optimal
@@ -233,6 +234,13 @@ An independent project; I am not affiliated with the dataset authors or the
 PyTransKit authors. The open question is how transport-based methods would need to
 be applied to this kind of data to compete with the SVM. If you work on transport
 methods or sign language recognition and have ideas, please open an issue.
+
+## Citing
+
+If you use this benchmark, please cite the archived release:
+
+> Haque, M. T. (2026). *GreenSign: an energy and accuracy benchmark for Bangla Sign
+> Language recognition on CPU* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25705314
 
 ## License
 
